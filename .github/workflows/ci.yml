@@ -2,13 +2,13 @@ name: Infinity Mesh CI
 
 on:
   push:
-    branches: [main, master]
   pull_request:
-    branches: [main, master]
+  workflow_dispatch:
 
 jobs:
   verify:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
@@ -17,10 +17,14 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: 'npm'
 
       - name: Install dependencies
-        run: npm ci
+        run: |
+          if [ -f package-lock.json ]; then
+            npm ci || npm install
+          else
+            npm install
+          fi
 
       - name: Run syntax lint check
         run: npm run lint
@@ -29,12 +33,15 @@ jobs:
         run: npm run build
 
       - name: Start coordinator and run automated tests
+        env:
+          PORT: 3000
         run: |
           node backend/server.js &
           SERVER_PID=$!
           trap "kill $SERVER_PID 2>/dev/null || true" EXIT
           for i in $(seq 1 30); do
             if curl -sf http://127.0.0.1:3000/api/health > /dev/null; then
+              echo "Infinity Mesh coordinator online on attempt $i"
               break
             fi
             sleep 0.5
