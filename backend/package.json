@@ -1,0 +1,19 @@
+{
+  "name": "infinity-mesh-backend",
+  "version": "1.0.0",
+  "description": "Infinity Mesh — Mobile Volunteer Inference Grid coordination server (Cloud Dynasty)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node ../tests/run-tests.js"
+  },
+  "keywords": ["infinity-mesh", "volunteer-computing", "webgpu", "distributed-ai", "cloud-dynasty"],
+  "author": "Infinity Dynasty / Cloud Dynasty",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "socket.io": "^4.8.0",
+    "uuid": "^10.0.0"
+  }
+}

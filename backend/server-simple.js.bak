@@ -1,0 +1,379 @@
+/**
+ * Infinity Mesh — Phase 2 + 3 Coordination Server (stdlib)
+ * Cloud Dynasty Edition
+ *
+ * Phase 2: Improved multi-node coordination, capability-aware scheduling,
+ *          progress reporting, better queue, heartbeat cleanup.
+ * Phase 3: AI job types (embedding / classify / image) supported via
+ *          browser-side Transformers.js (CDN). Server remains model-agnostic.
+ */
+
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+const { randomUUID } = require('crypto');
+
+const PORT = process.env.PORT || 3847;
+const FRONTEND = path.join(__dirname, '../frontend');
+
+const nodes = new Map();       // nodeId -> node
+const jobs = new Map();        // jobId -> job
+const jobQueue = [];           // pending jobs
+const credits = new Map();     // nodeId -> number
+const resultsStore = new Map(); // jobId -> final result payload
+
+function json(res, status, data) {
+  res.writeHead(status, {
+    'Content-Type': 'application/json',
+    'Access-Control-Allow-Origin': '*',
+    'Access-Control-Allow-Methods': 'GET,POST,OPTIONS',
+    'Access-Control-Allow-Headers': 'Content-Type'
+  });
+  res.end(JSON.stringify(data));
+}
+
+function parseBody(req) {
+  return new Promise((resolve) => {
+    let body = '';
+    req.on('data', c => body += c);
+    req.on('end', () => {
+      try { resolve(body ? JSON.parse(body) : {}); }
+      catch { resolve({}); }
+    });
+  });
+}
+
+function getStats() {
+  const list = Array.from(nodes.values());
+  const now = Date.now();
+  return {
+    totalNodes: list.length,
+    onlineNodes: list.filter(n => (n.status === 'online' || n.status === 'busy') && (now - n.lastSeen < 45000)).length,
+    totalCredits: Array.from(credits.values()).reduce((a, b) => a + b, 0),
+    pendingJobs: jobQueue.length,
+    activeJobs: Array.from(jobs.values()).filter(j => j.status === 'running').length,
+    completedJobs: Array.from(jobs.values()).filter(j => j.status === 'completed').length,
+    failedJobs: Array.from(jobs.values()).filter(j => j.status === 'failed').length,
+    version: '2.0.0-phase23',
+    brand: 'Cloud Dynasty'
+  };
+}
+
+function scoreNode(node, job) {
+  if (node.status !== 'online' || node.currentJob) return -1;
+  if (Date.now() - node.lastSeen > 40000) return -1;
+  const caps = node.capabilities || {};
+  let score = 10;
+  // Prefer nodes that declare support for the job family
+  if (job.type === 'embedding' || job.type === 'classify' || job.type === 'llm-tiny') {
+    if (caps.transformers) score += 80;
+    if (caps.webgpu) score += 40;
+    if (caps.wasm) score += 20;
+  }
+  if (job.type === 'image' || job.type === 'upscale') {
+    if (caps.webgpu) score += 50;
+    if (caps.canvas) score += 20;
+  }
+  if (job.type === 'cpu' || job.type === 'wasm') {
+    score += (caps.cores || 2) * 8;
+  }
+  if (caps.memoryGB) score += Math.min(caps.memoryGB * 4, 30);
+  if (caps.batteryLevel != null && caps.batteryLevel < 20 && !caps.charging) score -= 30;
+  return score;
+}
+
+function tryAssign(job) {
+  const ranked = Array.from(nodes.values())
+    .map(n => ({ n, s: scoreNode(n, job) }))
+    .filter(x => x.s > 0)
+    .sort((a, b) => b.s - a.s);
+  if (!ranked.length) return false;
+  const node = ranked[0].n;
+  job.status = 'running';
+  job.assignedNode = node.id;
+  job.startedAt = Date.now();
+  job.score = ranked[0].s;
+  node.currentJob = job.id;
+  node.status = 'busy';
+  return true;
+}
+
+function processQueue() {
+  while (jobQueue.length) {
+    const job = jobQueue[0];
+    if (tryAssign(job)) {
+      jobQueue.shift();
+    } else break;
+  }
+}
+
+function mime(p) {
+  if (p.endsWith('.html')) return 'text/html; charset=utf-8';
+  if (p.endsWith('.js')) return 'application/javascript';
+  if (p.endsWith('.css')) return 'text/css';
+  if (p.endsWith('.json')) return 'application/json';
+  if (p.endsWith('.png')) return 'image/png';
+  if (p.endsWith('.svg')) return 'image/svg+xml';
+  if (p.endsWith('.woff2')) return 'font/woff2';
+  return 'application/octet-stream';
+}
+
+// Heartbeat / stale cleaner
+setInterval(() => {
+  const now = Date.now();
+  for (const [id, node] of nodes) {
+    if (now - node.lastSeen > 50000 && node.status !== 'offline') {
+      if (node.currentJob) {
+        const job = jobs.get(node.currentJob);
+        if (job && job.status === 'running') {
+          job.status = 'pending';
+          job.assignedNode = null;
+          jobQueue.unshift(job);
+        }
+        node.currentJob = null;
+      }
+      node.status = 'offline';
+    }
+  }
+  processQueue();
+}, 12000);
+
+const server = http.createServer(async (req, res) => {
+  if (req.method === 'OPTIONS') {
+    res.writeHead(204, {
+      'Access-Control-Allow-Origin': '*',
+      'Access-Control-Allow-Methods': 'GET,POST,OPTIONS',
+      'Access-Control-Allow-Headers': 'Content-Type'
+    });
+    return res.end();
+  }
+
+  const url = new URL(req.url, `http://127.0.0.1:${PORT}`);
+  const p = url.pathname;
+
+  // ---------- API ----------
+  if (p === '/api/health') {
+    return json(res, 200, {
+      status: 'ok',
+      service: 'Infinity Mesh',
+      version: '2.0.0-phase23',
+      brand: 'Cloud Dynasty',
+      phases: ['1-foundation', '2-coordination', '3-ai'],
+      mode: 'simple+enhanced'
+    });
+  }
+
+  if (p === '/api/stats') return json(res, 200, getStats());
+
+  if (p === '/api/nodes' && req.method === 'GET') {
+    const now = Date.now();
+    return json(res, 200, Array.from(nodes.values()).map(n => ({
+      id: n.id,
+      name: n.name,
+      status: (now - n.lastSeen > 45000) ? 'offline' : n.status,
+      capabilities: n.capabilities,
+      credits: credits.get(n.id) || 0,
+      lastSeen: n.lastSeen,
+      currentJob: n.currentJob
+    })));
+  }
+
+  if (p === '/api/nodes/register' && req.method === 'POST') {
+    const body = await parseBody(req);
+    const id = body.nodeId || randomUUID();
+    const node = {
+      id,
+      name: body.name || `Node-${id.slice(0, 6)}`,
+      status: 'online',
+      capabilities: body.capabilities || {},
+      lastSeen: Date.now(),
+      currentJob: null,
+      registeredAt: Date.now()
+    };
+    nodes.set(id, node);
+    if (!credits.has(id)) credits.set(id, 0);
+    processQueue();
+    return json(res, 200, {
+      nodeId: id,
+      credits: credits.get(id),
+      message: 'Welcome to Infinity Mesh Phase 2/3. Device registered as volunteer node.'
+    });
+  }
+
+  if (p === '/api/nodes/heartbeat' && req.method === 'POST') {
+    const body = await parseBody(req);
+    const node = nodes.get(body.nodeId);
+    if (node) {
+      node.lastSeen = Date.now();
+      if (body.capabilities) node.capabilities = { ...node.capabilities, ...body.capabilities };
+      if (body.status && !node.currentJob) node.status = body.status;
+    }
+    return json(res, 200, { ok: true, serverTime: Date.now() });
+  }
+
+  if (p === '/api/jobs' && req.method === 'POST') {
+    const body = await parseBody(req);
+    if (!body.type) return json(res, 400, { error: 'type required' });
+    const allowed = ['cpu', 'wasm', 'image', 'upscale', 'llm-tiny', 'embedding', 'classify'];
+    if (!allowed.includes(body.type)) return json(res, 400, { error: 'unsupported type', allowed });
+
+    const job = {
+      id: randomUUID(),
+      type: body.type,
+      payload: body.payload || {},
+      priority: body.priority || 1,
+      status: 'pending',
+      createdAt: Date.now(),
+      assignedNode: null,
+      result: null,
+      creditsAwarded: 0,
+      progress: 0
+    };
+    jobs.set(job.id, job);
+    const assigned = tryAssign(job);
+    if (!assigned) jobQueue.push(job);
+    return json(res, 201, { jobId: job.id, status: job.status, distributed: assigned });
+  }
+
+  if (p.startsWith('/api/jobs/') && req.method === 'GET') {
+    const id = p.split('/').pop();
+    const job = jobs.get(id);
+    if (!job) return json(res, 404, { error: 'job not found' });
+    return json(res, 200, job);
+  }
+
+  // Node polls for work (Phase 2 improved claim)
+  if (p === '/api/jobs/claim' && req.method === 'POST') {
+    const body = await parseBody(req);
+    const node = nodes.get(body.nodeId);
+    if (!node) return json(res, 404, { error: 'node not registered' });
+    node.lastSeen = Date.now();
+
+    if (node.currentJob) {
+      const j = jobs.get(node.currentJob);
+      return json(res, 200, { job: j || null });
+    }
+
+    // Prefer already-assigned jobs for this node
+    for (const j of jobs.values()) {
+      if (j.status === 'running' && j.assignedNode === node.id) {
+        node.currentJob = j.id;
+        node.status = 'busy';
+        return json(res, 200, { job: j });
+      }
+    }
+
+    // Pull from queue with scoring
+    if (jobQueue.length) {
+      // re-score queue head
+      const job = jobQueue[0];
+      if (scoreNode(node, job) > 0) {
+        jobQueue.shift();
+        job.status = 'running';
+        job.assignedNode = node.id;
+        job.startedAt = Date.now();
+        node.currentJob = job.id;
+        node.status = 'busy';
+        return json(res, 200, { job });
+      }
+    }
+    return json(res, 200, { job: null });
+  }
+
+  // Progress updates from node
+  if (p === '/api/jobs/progress' && req.method === 'POST') {
+    const body = await parseBody(req);
+    const job = jobs.get(body.jobId);
+    if (job) {
+      job.progress = Math.min(100, Math.max(0, body.progress || 0));
+      job.progressMessage = body.message || null;
+    }
+    return json(res, 200, { ok: true });
+  }
+
+  // Result submission
+  if (p === '/api/jobs/result' && req.method === 'POST') {
+    const body = await parseBody(req);
+    const job = jobs.get(body.jobId);
+    const node = nodes.get(body.nodeId);
+    if (!job) return json(res, 404, { error: 'job not found' });
+
+    job.status = body.success ? 'completed' : 'failed';
+    job.result = body.result;
+    job.error = body.error;
+    job.computeMs = body.computeMs || 0;
+    job.completedAt = Date.now();
+    job.progress = 100;
+
+    let awarded = 0;
+    if (body.success && node) {
+      const base = (job.type === 'embedding' || job.type === 'classify') ? 25 :
+                   (job.type === 'image' || job.type === 'upscale') ? 20 : 10;
+      const timeFactor = Math.max(1, Math.floor((body.computeMs || 1000) / 800));
+      const capBonus = (node.capabilities?.webgpu ? 20 : 0) +
+                       (node.capabilities?.transformers ? 15 : 0) +
+                       (node.capabilities?.cores || 1);
+      awarded = base + timeFactor + capBonus;
+      job.creditsAwarded = awarded;
+      credits.set(node.id, (credits.get(node.id) || 0) + awarded);
+    }
+
+    if (node) {
+      node.currentJob = null;
+      node.status = 'online';
+      node.lastSeen = Date.now();
+    }
+
+    resultsStore.set(job.id, { result: job.result, creditsAwarded: awarded });
+    processQueue();
+    return json(res, 200, { ok: true, creditsAwarded: awarded, totalCredits: credits.get(body.nodeId) || 0 });
+  }
+
+  if (p.startsWith('/api/credits/')) {
+    const id = p.split('/').pop();
+    return json(res, 200, { nodeId: id, credits: credits.get(id) || 0 });
+  }
+
+  // Recent completed jobs for dashboard
+  if (p === '/api/jobs/recent') {
+    const recent = Array.from(jobs.values())
+      .filter(j => j.status === 'completed' || j.status === 'failed' || j.status === 'running')
+      .sort((a, b) => (b.completedAt || b.startedAt || b.createdAt) - (a.completedAt || a.startedAt || a.createdAt))
+      .slice(0, 20)
+      .map(j => ({
+        id: j.id, type: j.type, status: j.status,
+        creditsAwarded: j.creditsAwarded, computeMs: j.computeMs,
+        assignedNode: j.assignedNode, progress: j.progress
+      }));
+    return json(res, 200, recent);
+  }
+
+  // ---------- Static ----------
+  let filePath = path.join(FRONTEND, p === '/' ? 'index.html' : p);
+  if (!filePath.startsWith(FRONTEND)) {
+    res.writeHead(403); return res.end('Forbidden');
+  }
+  fs.readFile(filePath, (err, data) => {
+    if (err) {
+      fs.readFile(path.join(FRONTEND, 'index.html'), (e2, d2) => {
+        if (e2) { res.writeHead(404); return res.end('Not found'); }
+        res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8' });
+        res.end(d2);
+      });
+      return;
+    }
+    res.writeHead(200, { 'Content-Type': mime(filePath) });
+    res.end(data);
+  });
+});
+
+server.listen(PORT, () => {
+  console.log(`
+╔════════════════════════════════════════════════════════════════╗
+║  INFINITY MESH  ·  Phase 2 + 3  ·  Cloud Dynasty               ║
+║  Coordination Server  http://localhost:${PORT}                   ║
+║  Features: multi-node · capability scheduling · AI job types   ║
+║  Beyond Boundaries. Beyond Time.                               ║
+╚════════════════════════════════════════════════════════════════╝
+`);
+});

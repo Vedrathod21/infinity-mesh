@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#030509" />
+  <meta name="description" content="Infinity Mesh — Mobile Volunteer Inference Grid. Cloud Dynasty." />
+  <title>Infinity Mesh · Control Center · Cloud Dynasty</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/dynasty.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <a href="/" class="logo">
+        <span class="logo-mark">∞</span>
+        Infinity Mesh
+      </a>
+      <nav class="nav">
+        <a href="/" class="active">Control Center</a>
+        <a href="/node.html">Join as Node</a>
+        <a href="#jobs">Jobs</a>
+        <a href="#network">Network</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <p class="hero-tagline">Cloud Dynasty · Beyond Boundaries</p>
+        <h1>Mobile Volunteer<br><span class="gold">Inference Grid</span></h1>
+        <p>Transform unused computing power from Android phones, old laptops and browsers into a collaborative distributed AI infrastructure.</p>
+        <div class="flex gap-2 justify-between" style="justify-content:center;flex-wrap:wrap;">
+          <a href="/node.html" class="btn btn-primary">Become a Volunteer Node</a>
+          <button id="btn-submit-demo" class="btn btn-ghost">Submit Demo Job</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mb-3">
+      <div class="grid-4" id="stats-grid">
+        <div class="card card-glass">
+          <div class="stat-value" id="stat-nodes">0</div>
+          <div class="stat-label">Online Nodes</div>
+        </div>
+        <div class="card card-glass">
+          <div class="stat-value" id="stat-jobs">0</div>
+          <div class="stat-label">Active Jobs</div>
+        </div>
+        <div class="card card-glass">
+          <div class="stat-value" id="stat-completed">0</div>
+          <div class="stat-label">Completed</div>
+        </div>
+        <div class="card card-glass">
+          <div class="stat-value" id="stat-credits">0</div>
+          <div class="stat-label">Total Credits</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mb-3" id="jobs">
+      <div class="flex justify-between items-center mb-2">
+        <h2>Job Control</h2>
+        <span class="label">Submit · Distribute · Verify</span>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <form id="job-form">
+            <div class="form-group">
+              <label>Job Type</label>
+              <select id="job-type">
+                <option value="embedding">AI Embedding (Transformers.js)</option>
+                <option value="classify">AI Sentiment Classify</option>
+                <option value="cpu">CPU Intensive (Matrix)</option>
+                <option value="partitioned">Partitioned CPU (Phase 6)</option>
+                <option value="image">Image Processing</option>
+                <option value="upscale">Image Upscale Proxy</option>
+                <option value="video">Video Job Stub (Phase 6)</option>
+                <option value="wasm">WASM Compute</option>
+                <option value="llm-tiny">Tiny Text Transform</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Payload / Input</label>
+              <textarea id="job-payload" rows="3" placeholder='{"size": 256} or text / image description'>{"size": 128, "iterations": 3}</textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width:100%;">Submit Job to Swarm</button>
+          </form>
+        </div>
+        <div class="card">
+          <div class="label mb-2">Recent Jobs</div>
+          <div id="job-list" style="max-height:260px;overflow-y:auto;">
+            <p class="muted" style="font-size:0.85rem;">No jobs yet. Submit one to begin.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mb-3" id="network">
+      <div class="flex justify-between items-center mb-2">
+        <h2>Live Network</h2>
+        <span class="label">Real-time Volunteer Swarm</span>
+      </div>
+      <div class="card">
+        <div id="node-list">
+          <p class="muted" style="font-size:0.85rem;">Waiting for volunteer nodes to connect…</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="container mb-3" id="swarm">
+      <div class="flex justify-between items-center mb-2">
+        <h2>Live Swarm</h2>
+        <span class="label">Phase 5 · Cinematic Network</span>
+      </div>
+      <div class="card" style="padding:0;overflow:hidden;">
+        <canvas id="swarm-canvas" width="960" height="360" style="width:100%;height:auto;display:block;background:#030509;"></canvas>
+      </div>
+      <div class="mt-2 muted" style="font-size:0.75rem;" id="swarm-legend">Gold = high reputation · Blue = AI capable · Pulse = busy</div>
+    </section>
+
+    <section class="container mb-3">
+      <div class="label mb-2">System Log</div>
+      <div class="log-panel" id="system-log"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">CLOUD DYNASTY</div>
+      <div class="footer-tag">Beyond Boundaries · Beyond Time · Infinity Mesh MVP</div>
+    </div>
+  </footer>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/dashboard.js"></script>
+</body>
+</html>

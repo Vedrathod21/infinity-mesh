@@ -1,0 +1,35 @@
+{
+  "savedAt": 1797195206619,
+  "credits": {
+    "1b035686-3854-46dd-bc88-be771daec75e": 52,
+    "74b8a038-a60c-41ed-8d5d-b51a723c8ac8": 0
+  },
+  "reputation": {
+    "1b035686-3854-46dd-bc88-be771daec75e": {
+      "score": 52,
+      "success": 1,
+      "fail": 0,
+      "totalMs": 1500,
+      "lastUpdate": 1797195178859
+    },
+    "74b8a038-a60c-41ed-8d5d-b51a723c8ac8": {
+      "score": 50,
+      "success": 0,
+      "fail": 0,
+      "totalMs": 0,
+      "lastUpdate": 1797195189318
+    }
+  },
+  "apiKeys": {
+    "im_bdb2a48e696f40d1a45e8095": {
+      "name": "demo",
+      "created": 1797195178438,
+      "calls": 0
+    },
+    "im_a65d15e9f5d94584993be63a": {
+      "name": "demo-dev",
+      "created": 1797195189760,
+      "calls": 0
+    }
+  }
+}
