@@ -1,5 +1,5 @@
 {
-  "savedAt": 1797306492497,
+  "savedAt": 1797306821387,
   "webhookSecret": "4bcdf41e1f7744c18d0952f7f55d79892426744546c24d6c90c95ac5aa7b77b0",
   "credits": {
     "1b035686-3854-46dd-bc88-be771daec75e": 52,
@@ -205,7 +205,18 @@
     "6830a299-996c-4882-8568-48ba8a1ae31b": 0,
     "80530285-7edf-46ca-a1b5-504cd931aef4": 11,
     "593e9006-d9c3-4eee-a212-22efc1cccca2": 0,
-    "98c71a2d-b337-4ed2-97c0-cb7a356ec1ef": 32
+    "98c71a2d-b337-4ed2-97c0-cb7a356ec1ef": 32,
+    "109daf09-ad1a-4b86-aba8-b8b81cb29bdc": 57,
+    "0f895551-4537-49bd-8e4f-86fe87eee943": 17,
+    "25be3bba-e9a8-4c9d-9775-b5c57d185fc6": 43,
+    "80a163eb-f4c6-4545-b4c9-f532c7f614ea": 19,
+    "9859efe1-8e29-48c1-82ef-4ddd0ffa5e6c": 0,
+    "a1d64c56-e670-4f18-b3c8-022315ead961": 19,
+    "333d1747-85be-4107-8aa5-4abca29f3e97": 19,
+    "070af870-6357-43ba-b6ea-a3e7156456ee": 0,
+    "9f9cb1ad-2c00-43f7-8ad1-9fa617163637": 19,
+    "9118845d-1cf5-46f8-b3e8-5aced0ad7c89": 0,
+    "81061902-4b57-4289-89ad-48dc86b91b77": 54
   },
   "reputation": {
     "1b035686-3854-46dd-bc88-be771daec75e": {
@@ -1635,6 +1646,83 @@
       "fail": 0,
       "totalMs": 110,
       "lastUpdate": 1797306492496
+    },
+    "109daf09-ad1a-4b86-aba8-b8b81cb29bdc": {
+      "score": 46,
+      "success": 3,
+      "fail": 2,
+      "totalMs": 780,
+      "lastUpdate": 1797306820088
+    },
+    "0f895551-4537-49bd-8e4f-86fe87eee943": {
+      "score": 52,
+      "success": 1,
+      "fail": 0,
+      "totalMs": 110,
+      "lastUpdate": 1797306820116
+    },
+    "25be3bba-e9a8-4c9d-9775-b5c57d185fc6": {
+      "score": 52,
+      "success": 1,
+      "fail": 0,
+      "totalMs": 140,
+      "lastUpdate": 1797306820145
+    },
+    "80a163eb-f4c6-4545-b4c9-f532c7f614ea": {
+      "score": 52,
+      "success": 1,
+      "fail": 0,
+      "totalMs": 250,
+      "lastUpdate": 1797306820488
+    },
+    "9859efe1-8e29-48c1-82ef-4ddd0ffa5e6c": {
+      "score": 45,
+      "success": 0,
+      "fail": 1,
+      "totalMs": 220,
+      "lastUpdate": 1797306820488
+    },
+    "a1d64c56-e670-4f18-b3c8-022315ead961": {
+      "score": 52,
+      "success": 1,
+      "fail": 0,
+      "totalMs": 240,
+      "lastUpdate": 1797306820488
+    },
+    "333d1747-85be-4107-8aa5-4abca29f3e97": {
+      "score": 52,
+      "success": 1,
+      "fail": 0,
+      "totalMs": 120,
+      "lastUpdate": 1797306820985
+    },
+    "070af870-6357-43ba-b6ea-a3e7156456ee": {
+      "score": 50,
+      "success": 0,
+      "fail": 0,
+      "totalMs": 0,
+      "lastUpdate": 1797306820976
+    },
+    "9f9cb1ad-2c00-43f7-8ad1-9fa617163637": {
+      "score": 52,
+      "success": 1,
+      "fail": 0,
+      "totalMs": 135,
+      "lastUpdate": 1797306821009
+    },
+    "9118845d-1cf5-46f8-b3e8-5aced0ad7c89": {
+      "score": 45,
+      "success": 0,
+      "fail": 1,
+      "totalMs": 331,
+      "lastUpdate": 1797306821355
+    },
+    "81061902-4b57-4289-89ad-48dc86b91b77": {
+      "score": 52,
+      "success": 1,
+      "fail": 0,
+      "totalMs": 110,
+      "lastUpdate": 1797306821387
     }
   },
   "apiKeys": {
@@ -3679,9 +3767,227 @@
         "creditsAwarded": 32,
         "error": null
       }
+    ],
+    "109daf09-ad1a-4b86-aba8-b8b81cb29bdc": [
+      {
+        "t": 1797306820088,
+        "jobId": "184b4586-3397-434c-990f-6a721d8f587b",
+        "type": "cpu",
+        "status": "failed",
+        "computeMs": 10,
+        "creditsAwarded": 0,
+        "error": "fraud_signal"
+      },
+      {
+        "t": 1797306820085,
+        "jobId": "184b4586-3397-434c-990f-6a721d8f587b",
+        "type": "cpu",
+        "status": "retried",
+        "computeMs": 50,
+        "creditsAwarded": 0,
+        "error": "transient_error"
+      },
+      {
+        "t": 1797306820075,
+        "jobId": "1e697877-36eb-4cd5-a745-25c6b67e61a4",
+        "type": "cpu",
+        "status": "completed",
+        "computeMs": 150,
+        "creditsAwarded": 19,
+        "error": null
+      },
+      {
+        "t": 1797306820069,
+        "jobId": "2bdc90d4-bb0d-45e2-bc1c-e231551a05af",
+        "type": "cpu",
+        "status": "completed",
+        "computeMs": 150,
+        "creditsAwarded": 19,
+        "error": null
+      },
+      {
+        "t": 1797306820060,
+        "jobId": "047b5ea8-0901-4ac7-a0f5-eca5b647e0b1",
+        "type": "wasm",
+        "status": "completed",
+        "computeMs": 420,
+        "creditsAwarded": 19,
+        "error": null
+      }
+    ],
+    "0f895551-4537-49bd-8e4f-86fe87eee943": [
+      {
+        "t": 1797306820116,
+        "jobId": "17671e10-3c8a-46b8-8605-ced7dc98b377",
+        "type": "cpu",
+        "status": "completed",
+        "computeMs": 110,
+        "creditsAwarded": 17,
+        "error": null
+      }
+    ],
+    "25be3bba-e9a8-4c9d-9775-b5c57d185fc6": [
+      {
+        "t": 1797306820145,
+        "jobId": "ac2ae310-9fb8-4393-a4b8-24f99c6384f9",
+        "type": "cpu",
+        "status": "completed",
+        "computeMs": 140,
+        "creditsAwarded": 43,
+        "error": null
+      }
+    ],
+    "80a163eb-f4c6-4545-b4c9-f532c7f614ea": [
+      {
+        "t": 1797306820488,
+        "jobId": "0c20db77-bbbf-4286-aa27-4c1aca8fd53d",
+        "type": "wasm",
+        "status": "completed",
+        "computeMs": 250,
+        "creditsAwarded": 19,
+        "quorumRole": "consensus"
+      }
+    ],
+    "a1d64c56-e670-4f18-b3c8-022315ead961": [
+      {
+        "t": 1797306820488,
+        "jobId": "0c20db77-bbbf-4286-aa27-4c1aca8fd53d",
+        "type": "wasm",
+        "status": "completed",
+        "computeMs": 240,
+        "creditsAwarded": 19,
+        "quorumRole": "consensus"
+      }
+    ],
+    "9859efe1-8e29-48c1-82ef-4ddd0ffa5e6c": [
+      {
+        "t": 1797306820488,
+        "jobId": "0c20db77-bbbf-4286-aa27-4c1aca8fd53d",
+        "type": "wasm",
+        "status": "dissenting",
+        "computeMs": 220,
+        "creditsAwarded": 0,
+        "quorumRole": "dissenting",
+        "error": "quorum_mismatch"
+      }
+    ],
+    "333d1747-85be-4107-8aa5-4abca29f3e97": [
+      {
+        "t": 1797306820985,
+        "jobId": "227b39fe-ae67-45b0-a909-e4b04297113d",
+        "type": "wasm",
+        "status": "completed",
+        "computeMs": 120,
+        "creditsAwarded": 19,
+        "error": null
+      }
+    ],
+    "9f9cb1ad-2c00-43f7-8ad1-9fa617163637": [
+      {
+        "t": 1797306821009,
+        "jobId": "2cd60829-43a3-4fa3-a6ea-1f3b44e9c221",
+        "type": "llm-tiny",
+        "status": "completed",
+        "computeMs": 135,
+        "creditsAwarded": 19,
+        "error": null
+      }
+    ],
+    "9118845d-1cf5-46f8-b3e8-5aced0ad7c89": [
+      {
+        "t": 1797306821355,
+        "jobId": "0070c3ea-f576-4da0-aba1-672fc7c0f4fc",
+        "type": "cpu",
+        "status": "failed",
+        "computeMs": 331,
+        "creditsAwarded": 0,
+        "error": "execution_timeout"
+      }
+    ],
+    "81061902-4b57-4289-89ad-48dc86b91b77": [
+      {
+        "t": 1797306821387,
+        "jobId": "6f8cdcf8-f1ea-4824-9782-5721accb2bf9",
+        "type": "cpu",
+        "status": "completed",
+        "computeMs": 110,
+        "creditsAwarded": 54,
+        "error": null
+      }
     ]
   },
   "auditLog": [
+    {
+      "t": 1797306821374,
+      "severity": "info",
+      "action": "job_cancelled",
+      "jobId": "8960c4d2-d7b3-4bef-be63-b574df347a89",
+      "type": "webgpu"
+    },
+    {
+      "t": 1797306821367,
+      "severity": "medium",
+      "action": "invalid_api_key",
+      "path": "/v1/jobs"
+    },
+    {
+      "t": 1797306821363,
+      "severity": "medium",
+      "action": "api_key_revoked",
+      "prefix": "im_4a5cb38",
+      "name": "test-suite"
+    },
+    {
+      "t": 1797306820989,
+      "severity": "medium",
+      "action": "duplicate_result_replay",
+      "jobId": "227b39fe-ae67-45b0-a909-e4b04297113d",
+      "nodeId": "333d1747-85be-4107-8aa5-4abca29f3e97"
+    },
+    {
+      "t": 1797306820983,
+      "severity": "high",
+      "action": "unauthorized_result_submission",
+      "jobId": "227b39fe-ae67-45b0-a909-e4b04297113d",
+      "expectedNode": "333d1747-85be-4107-8aa5-4abca29f3e97",
+      "gotNode": "070af870-6357-43ba-b6ea-a3e7156456ee"
+    },
+    {
+      "t": 1797306820488,
+      "severity": "high",
+      "action": "quorum_mismatch",
+      "jobId": "0c20db77-bbbf-4286-aa27-4c1aca8fd53d",
+      "nodeId": "9859efe1-8e29-48c1-82ef-4ddd0ffa5e6c",
+      "expectedFingerprint": "6a3ec345f99ebfb8",
+      "submittedFingerprint": "ce1d1c8debbce13a"
+    },
+    {
+      "t": 1797306820106,
+      "severity": "medium",
+      "action": "invalid_api_key",
+      "path": "/v1/jobs"
+    },
+    {
+      "t": 1797306820103,
+      "severity": "info",
+      "action": "api_key_created",
+      "name": "test-suite",
+      "prefix": "im_4a5cb38"
+    },
+    {
+      "t": 1797306820088,
+      "severity": "high",
+      "action": "fraud_signal_detected",
+      "jobId": "184b4586-3397-434c-990f-6a721d8f587b",
+      "nodeId": "109daf09-ad1a-4b86-aba8-b8b81cb29bdc",
+      "signals": [
+        {
+          "code": "empty_result",
+          "severity": "high",
+          "detail": "Worker submitted empty result"
+        }
+      ]
+    },
     {
       "t": 1797306492480,
       "severity": "info",
@@ -4418,83 +4724,6 @@
       "action": "duplicate_result_replay",
       "jobId": "6ae14acd-c0b1-4704-9caf-f878518134fe",
       "nodeId": "6e099ef9-3d9b-4f72-a451-29538f5b8011"
-    },
-    {
-      "t": 1797305400166,
-      "severity": "high",
-      "action": "unauthorized_result_submission",
-      "jobId": "6ae14acd-c0b1-4704-9caf-f878518134fe",
-      "expectedNode": "6e099ef9-3d9b-4f72-a451-29538f5b8011",
-      "gotNode": "a1e8e62c-3b19-4192-9899-56f7806a1586"
-    },
-    {
-      "t": 1797305399731,
-      "severity": "high",
-      "action": "quorum_mismatch",
-      "jobId": "b862b02a-d0fd-45bf-96bd-36d8cb77b98c",
-      "nodeId": "00b8bf69-0bc3-4d1c-8150-8f56e0307ceb",
-      "expectedFingerprint": "6a3ec345f99ebfb8",
-      "submittedFingerprint": "ce1d1c8debbce13a"
-    },
-    {
-      "t": 1797305399362,
-      "severity": "medium",
-      "action": "invalid_api_key",
-      "path": "/v1/jobs"
-    },
-    {
-      "t": 1797305399360,
-      "severity": "info",
-      "action": "api_key_created",
-      "name": "test-suite",
-      "prefix": "im_7a4a0db"
-    },
-    {
-      "t": 1797305399346,
-      "severity": "high",
-      "action": "fraud_signal_detected",
-      "jobId": "50374f98-98b2-4eee-a877-0d78b7bf234d",
-      "nodeId": "b8f237f2-2106-4adb-9f72-d742f9457a1c",
-      "signals": [
-        {
-          "code": "empty_result",
-          "severity": "high",
-          "detail": "Worker submitted empty result"
-        },
-        {
-          "code": "duplicate_result",
-          "severity": "medium",
-          "otherNode": "bb320644-6e42-4729-9a79-1a4668479dce"
-        }
-      ]
-    },
-    {
-      "t": 1797305398633,
-      "severity": "medium",
-      "action": "invalid_api_key",
-      "path": "/v1/jobs"
-    },
-    {
-      "t": 1797305398631,
-      "severity": "medium",
-      "action": "api_key_revoked",
-      "prefix": "im_e6dc481",
-      "name": "test-suite"
-    },
-    {
-      "t": 1797305398245,
-      "severity": "medium",
-      "action": "duplicate_result_replay",
-      "jobId": "a3d379ab-0c2b-4427-9448-8f56cb91a909",
-      "nodeId": "8f3b361d-6760-4722-a118-a0be97250bde"
-    },
-    {
-      "t": 1797305398240,
-      "severity": "high",
-      "action": "unauthorized_result_submission",
-      "jobId": "a3d379ab-0c2b-4427-9448-8f56cb91a909",
-      "expectedNode": "8f3b361d-6760-4722-a118-a0be97250bde",
-      "gotNode": "16160717-af68-4aeb-b322-aa7532000bd8"
     }
   ]
 }

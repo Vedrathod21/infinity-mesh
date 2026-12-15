@@ -82,7 +82,7 @@ Many users and developers face challenges such as:
 
 ### Docker Deployment
 ```bash
-docker compose up --build
+docker compose -f docker/docker-compose.yml up --build
 ```
 
 ### Vercel Serverless Deployment

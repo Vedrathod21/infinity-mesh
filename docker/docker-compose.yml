@@ -1,6 +1,8 @@
 services:
   coordinator:
-    build: .
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
     container_name: infinity-mesh-coordinator
     ports:
       - "3000:3000"
@@ -31,7 +33,7 @@ services:
     ports:
       - "5432:5432"
     volumes:
-      - ./backend/lib/postgres-schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ../backend/lib/postgres-schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
       - pg_data:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U infinity -d infinity_mesh"]

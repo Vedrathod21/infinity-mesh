@@ -2,7 +2,7 @@ FROM node:22-alpine
 
 WORKDIR /app
 
-COPY package.json bun.lock* ./
+COPY package.json package-lock.json* bun.lock* ./
 RUN npm install --omit=dev
 
 COPY backend ./backend
