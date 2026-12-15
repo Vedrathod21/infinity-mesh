@@ -1,0 +1,21 @@
+{
+  "name": "infinity-mesh",
+  "private": true,
+  "version": "3.0.0",
+  "description": "Infinity Mesh — Mobile Volunteer Inference Grid. Cloud Dynasty.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "test": "node tests/unit-tests.js && node tests/run-tests.js",
+    "build": "node --check backend/server.js && node --check api/index.js",
+    "lint": "node --check backend/server.js && node --check api/index.js && node --check backend/lib/security.js && node --check backend/lib/scheduler.js && node --check backend/lib/persistence.js && node --check backend/lib/pg-store.js && node --check backend/lib/cluster-bus.js && node --check frontend/js/compute-worker.js && node --check frontend/js/dashboard.js && node --check frontend/js/node.js && node --check frontend/sw.js && node --check tests/unit-tests.js && node --check tests/run-tests.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.0",
+    "socket.io": "^4.8.0",
+    "socket.io-client": "^4.8.0",
+    "uuid": "^10.0.0"
+  }
+}

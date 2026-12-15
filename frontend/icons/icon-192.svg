@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" role="img" aria-label="Cloud Dynasty Sovereign Crest">
+  <defs>
+    <linearGradient id="cdGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D9E0E8"/>
+      <stop offset="55%" stop-color="#C8A96B"/>
+      <stop offset="100%" stop-color="#315D91"/>
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="36" fill="#030509"/>
+  <circle cx="96" cy="96" r="68" fill="none" stroke="#315D91" stroke-width="2" opacity="0.65"/>
+  <circle cx="96" cy="96" r="54" fill="none" stroke="#AAB7C8" stroke-width="1.5" stroke-dasharray="10 6" opacity="0.7"/>
+  <polygon points="96,36 144,96 96,156 48,96" fill="none" stroke="url(#cdGrad)" stroke-width="2.5"/>
+  <path d="M58 96 C70 76, 86 76, 96 96 C106 116, 122 116, 134 96 C122 76, 106 76, 96 96 C86 116, 70 116, 58 96 Z" fill="none" stroke="#C8A96B" stroke-width="3"/>
+  <circle cx="96" cy="96" r="4" fill="#F4F3EF"/>
+</svg>

@@ -4,72 +4,130 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#030509" />
-  <meta name="description" content="Join Infinity Mesh as a volunteer compute node. Cloud Dynasty." />
-  <title>Join as Node · Infinity Mesh · Cloud Dynasty</title>
+  <meta name="description" content="Join Cloud Dynasty · Infinity Mesh as a sovereign volunteer compute node." />
+  <title>Volunteer Node · Cloud Dynasty · Infinity Mesh</title>
   <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/dynasty.css" />
 </head>
 <body>
+  <div id="celestial-progress" class="celestial-progress" aria-hidden="true"></div>
+
   <header class="header">
     <div class="container header-inner">
       <a href="/" class="logo">
-        <span class="logo-mark">∞</span>
-        Infinity Mesh
+        <span class="dynasty-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="30" height="30" fill="none">
+            <circle cx="32" cy="32" r="28" stroke="#315D91" stroke-width="1.5" opacity="0.7" />
+            <circle class="orbit-ring" cx="32" cy="32" r="22" stroke="#AAB7C8" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.85" />
+            <polygon points="32,10 52,32 32,54 12,32" stroke="#C8A96B" stroke-width="1.5" />
+            <path d="M19 32 C24 24, 29 24, 32 32 C35 40, 40 40, 45 32 C40 24, 35 24, 32 32 C29 40, 24 40, 19 32 Z" stroke="#F4F3EF" stroke-width="1.6" />
+          </svg>
+        </span>
+        Cloud Dynasty
       </a>
-      <nav class="nav">
+      <nav class="nav" aria-label="Primary Navigation">
         <a href="/">Control Center</a>
-        <a href="/node.html" class="active">Join as Node</a>
+        <a href="/node.html" class="active">Volunteer Node</a>
+        <a href="#node-controls">Controls</a>
+        <a href="#contribution-history">History</a>
+        <a href="#safety-consent">Sovereignty</a>
       </nav>
+      <div class="header-cta">
+        <a href="/" class="btn btn-ghost">Control Center</a>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero pillar-section">
       <div class="container">
-        <p class="hero-tagline">Volunteer Compute · Zero Account</p>
-        <h1>Contribute Your<br><span class="gold">Unused Power</span></h1>
-        <p>Your device stays in your control. Explicit consent. Configurable limits. Transparent credits.</p>
+        <div class="hero-crest" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="38" height="38" fill="none">
+            <circle class="orbit-ring" cx="32" cy="32" r="26" stroke="#AAB7C8" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.75" />
+            <polygon points="32,8 54,32 32,56 10,32" stroke="#C8A96B" stroke-width="1.5" />
+            <path d="M18 32 C23 23, 29 23, 32 32 C35 41, 41 41, 46 32 C41 23, 35 23, 32 32 C29 41, 23 41, 18 32 Z" stroke="#F4F3EF" stroke-width="1.6" />
+          </svg>
+        </div>
+        <p class="hero-tagline">Cloud Dynasty · Sovereign Compute Node</p>
+        <h1>Contribute Your <span class="editorial-italic gold">Infinite Capacity</span></h1>
+        <p>Zero accounts. Explicit human consent. Configurable CPU and battery boundaries with transparent reputation and credit accounting.</p>
       </div>
     </section>
 
-    <section class="container mb-3">
+    <section class="container pillar-section" id="node-controls">
       <div class="grid-2">
         <div class="card">
-          <div class="label mb-2">Node Status</div>
+          <div class="label mb-2">Node Control &amp; Safety Limits</div>
           <div id="node-status-area">
-            <p class="muted" style="margin-bottom:1rem;">Not connected. Detect capabilities and join the swarm.</p>
+            <p class="muted" style="margin-bottom:1rem;">Not connected. Detect capabilities and start computing when ready.</p>
             <div class="form-group">
-              <label>Node Display Name (optional)</label>
+              <label for="node-name">Node Display Name (optional)</label>
               <input type="text" id="node-name" placeholder="My Phone / Old Laptop" maxlength="32" />
             </div>
             <div class="form-group">
-              <label>CPU Limit (%)</label>
+              <label for="cpu-limit">CPU Limit (%)</label>
               <input type="range" id="cpu-limit" min="10" max="100" value="50" />
               <div class="flex justify-between" style="font-size:0.75rem;color:var(--cd-muted);">
-                <span>10%</span>
+                <span>10% (Cool)</span>
                 <span id="cpu-limit-val">50%</span>
-                <span>100%</span>
+                <span>100% (Max)</span>
               </div>
             </div>
-            <div class="flex gap-2 mt-2">
-              <button id="btn-detect" class="btn btn-ghost">Detect Capabilities</button>
-              <button id="btn-join" class="btn btn-primary" disabled>Join Swarm</button>
+            <div class="form-group">
+              <label for="min-battery">Auto-Pause Below Battery (%)</label>
+              <select id="min-battery">
+                <option value="0">Disabled (Run anytime)</option>
+                <option value="20" selected>Pause below 20% (Recommended)</option>
+                <option value="35">Pause below 35%</option>
+                <option value="50">Pause below 50%</option>
+              </select>
             </div>
-            <button id="btn-leave" class="btn btn-danger mt-2 hidden" style="width:100%;">Leave Swarm & Stop</button>
+            <div class="form-group">
+              <label>Allowed Workload Types</label>
+              <div class="flex gap-2" style="flex-wrap:wrap;font-size:0.84rem;color:var(--cd-silver);">
+                <label style="display:inline-flex;align-items:center;gap:0.4rem;text-transform:none;letter-spacing:0;margin:0;cursor:pointer;">
+                  <input type="checkbox" id="pref-ai" checked style="width:auto;" /> AI (Embedding/Classify)
+                </label>
+                <label style="display:inline-flex;align-items:center;gap:0.4rem;text-transform:none;letter-spacing:0;margin:0;cursor:pointer;">
+                  <input type="checkbox" id="pref-img" checked style="width:auto;" /> Image / Video
+                </label>
+                <label style="display:inline-flex;align-items:center;gap:0.4rem;text-transform:none;letter-spacing:0;margin:0;cursor:pointer;">
+                  <input type="checkbox" id="pref-cpu" checked style="width:auto;" /> CPU / WASM
+                </label>
+              </div>
+            </div>
+            <div class="flex gap-2 mt-2" style="flex-wrap:wrap;">
+              <button id="btn-detect" class="btn btn-ghost">Detect Capabilities</button>
+              <button id="btn-benchmark" class="btn btn-ghost">Benchmark</button>
+              <button id="btn-join" class="btn btn-primary" disabled>Start Computing</button>
+            </div>
+            <div class="flex gap-2 mt-2" style="flex-wrap:wrap;">
+              <button id="btn-pause" class="btn btn-ghost hidden" style="flex:1;">Pause Computing</button>
+              <button id="btn-resume" class="btn btn-primary hidden" style="flex:1;">Resume Computing</button>
+              <button id="btn-stop" class="btn btn-ghost hidden" style="flex:1;">Stop Computing</button>
+            </div>
+            <button id="btn-leave" class="btn btn-danger mt-2 hidden" style="width:100%;">Leave Network &amp; Disconnect</button>
           </div>
         </div>
 
         <div class="card">
-          <div class="label mb-2">Detected Capabilities</div>
+          <div class="label mb-2">Detected Capabilities &amp; Reputation</div>
           <div id="caps-display">
-            <p class="muted" style="font-size:0.85rem;">Run detection to see what this device can contribute.</p>
+            <p class="muted" style="font-size:0.86rem;">Run detection to see what this device can contribute.</p>
           </div>
-          <div class="mt-3">
-            <div class="label mb-1">Credits Earned</div>
-            <div class="stat-value" id="my-credits" style="font-size:1.75rem;">0</div>
+          <div class="grid-2 mt-3">
+            <div>
+              <div class="label mb-1">Credits Earned</div>
+              <div class="stat-value" id="my-credits" style="font-size:1.85rem;">0</div>
+            </div>
+            <div>
+              <div class="label mb-1">Reputation</div>
+              <div class="stat-value" id="my-reputation" style="font-size:1.85rem;">50</div>
+            </div>
           </div>
         </div>
       </div>
@@ -81,11 +139,27 @@
           <div class="label">Current / Recent Work</div>
           <span id="work-status" class="badge badge-offline">Idle</span>
         </div>
-        <div id="work-info" class="muted" style="font-size:0.85rem;">
-          Waiting for jobs from the control center…
+        <div id="work-info" class="muted" style="font-size:0.86rem;">
+          Waiting for explicit start…
         </div>
         <div class="progress-bar mt-2 hidden" id="work-progress">
           <div class="progress-fill" id="work-progress-fill" style="width:0%"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container mb-3" id="contribution-history">
+      <div class="card">
+        <div class="flex justify-between items-center mb-2">
+          <div>
+            <div class="label">Contribution History</div>
+            <div class="muted" id="history-summary" style="font-size:0.82rem;margin-top:0.2rem;">No executed jobs recorded for this node yet.</div>
+          </div>
+          <button id="btn-refresh-history" class="btn btn-ghost" style="padding:0.4rem 0.9rem;font-size:0.75rem;">Refresh</button>
+        </div>
+        <div id="history-badges" class="flex gap-1 mb-2" style="flex-wrap:wrap;"></div>
+        <div id="history-container" style="overflow-x:auto;">
+          <p class="muted" style="font-size:0.86rem;">Connect and run jobs to view your per-node contribution history.</p>
         </div>
       </div>
     </section>
@@ -95,16 +169,15 @@
       <div class="log-panel" id="node-log"></div>
     </section>
 
-    <section class="container mb-3">
+    <section class="container pillar-section" id="safety-consent">
       <div class="card card-glass">
-        <h3 class="mb-2">Safety & Consent</h3>
-        <ul class="muted" style="font-size:0.85rem;padding-left:1.2rem;line-height:1.8;">
-          <li>Computing starts only after you explicitly join.</li>
-          <li>You control start, pause and stop at any time.</li>
-          <li>Configurable CPU limit protects battery and thermal.</li>
-          <li>No access to private files or personal data.</li>
-          <li>Transparent contribution and credit accounting.</li>
-          <li>Safe disconnect cleans up running tasks.</li>
+        <h3 class="mb-2">Digital Sovereignty &amp; Volunteer Consent</h3>
+        <ul class="muted" style="font-size:0.86rem;padding-left:1.25rem;line-height:1.85;">
+          <li>Computing starts only after you explicitly press Start Computing.</li>
+          <li>You control start, pause, resume, stop, and leave at any moment.</li>
+          <li>Configurable CPU limits, battery auto-pause, Wake Lock, and Data-Saver guards protect mobile hardware.</li>
+          <li>Off-thread Web Worker sandboxing keeps the UI responsive without accessing local files.</li>
+          <li>Transparent reputation, verified badges, and credit accounting backed by coordinator verification.</li>
         </ul>
       </div>
     </section>
@@ -112,13 +185,17 @@
 
   <footer class="footer">
     <div class="container">
-      <div class="footer-brand">CLOUD DYNASTY</div>
-      <div class="footer-tag">Beyond Boundaries · Beyond Time · Infinity Mesh MVP</div>
+      <div class="footer-monumental">CLOUD DYNASTY</div>
+      <div class="footer-signature">Built on Vision · United by Purpose · Defined by Infinity</div>
+      <div class="footer-tag">Beyond Boundaries · Beyond Time · Infinity Mesh</div>
+      <div class="footer-links">
+        <a href="/">Control Center</a>
+        <a href="/api/metrics" target="_blank" rel="noopener">Prometheus Metrics</a>
+      </div>
     </div>
   </footer>
 
   <script src="/socket.io/socket.io.js"></script>
-  <script src="/js/compute-worker.js"></script>
   <script src="/js/node.js"></script>
 </body>
 </html>

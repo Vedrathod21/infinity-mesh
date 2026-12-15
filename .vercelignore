@@ -1,0 +1,19 @@
+# Tests and testing artifacts
+tests/
+*.test.js
+
+# Binary documentation assets
+docs/*.docx
+docs/*.pdf
+docs/*.py
+
+# Git & local environment
+.git/
+.github/
+.env
+.env.local
+.DS_Store
+
+# Persistent local data
+data/
+*.log

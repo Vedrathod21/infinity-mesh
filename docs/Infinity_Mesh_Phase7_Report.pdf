@@ -1,0 +1,608 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R] /Count 7 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5768 >>
+stream
+0.78 0.66 0.42 RG 1 w 54 756 m 558 756 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 762 Td (INFINITY MESH | CLOUD DYNASTY | PHASE 7 REPORT v3.1.0) Tj ET
+0.03 0.06 0.11 rg 54 660 504 75 re f
+BT /F2 10 Tf 0.78 0.66 0.42 rg 72 715 Td (CLOUD DYNASTY | INFINITY DYNASTY ORGANIZATION) Tj ET
+BT /F2 20 Tf 0.96 0.95 0.94 rg 72 690 Td (INFINITY MESH -- PHASE 7 DELIVERABLE) Tj ET
+BT /F1 10 Tf 0.75 0.78 0.85 rg 72 672 Td (Mobile Volunteer Inference Grid | v3.6.0 | 99/99 Verified Tests) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 635 Td (1. Executive Summary) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 629 m 558 629 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 615 Td (Infinity Mesh \(Cloud Dynasty Edition -- Beyond Boundaries. Beyond Time.\) is a mobile-first,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 602 Td (zero-account volunteer computing and distributed AI inference grid. It enables Android) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 589 Td (smartphones, older laptops, and desktop browsers to contribute idle CPU, WebAssembly,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 576 Td (Canvas, and WebGPU resources via a Progressive Web App \(PWA\) control center and volunteer) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 563 Td (node client.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 546 Td (Through Phase 7+ / v3.6.0, the codebase runs on a unified Express + Socket.IO server on) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 533 Td (0.0.0.0:3000 with dedicated security, weighted scheduler, running-job timeout recovery, job) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 520 Td (cancellation \(`POST /api/jobs/:id/cancel`\), Prometheus observability \(`GET /api/metrics`\),) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 507 Td (atomic JSON / pluggable PostgreSQL storage \(`pg-store.js`\), in-memory / Redis cluster) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 494 Td (pub/sub with cross-instance relay \(`cluster-bus.js`\), off-thread Web Worker + WebAssembly) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 481 Td (binary kernel, WGSL WebGPU shader, batch AI/text processing, Screen Wake Lock / visibility /) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 468 Td (Network Data-Saver awareness, verified achievement badges, GitHub Actions CI, and a) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 455 Td (99-assertion automated test suite \(33 unit + 66 E2E, 0 failed\).) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 438 Td (2. Project Objectives) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 432 m 558 432 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 418 Td (Primary Mission: Close the white space between legacy heavyweight desktop grids \(e.g.,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 405 Td (BOINC\) and modern browser/mobile devices by delivering a zero-account, consent-first,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 392 Td (cinematic AI render and compute swarm.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 375 Td (Core Deliverables Achieved: \(1\) Frictionless browser volunteer joining \(/node.html\); \(2\)) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 362 Td (Centralized real-time Control Center \(/\) with Swarm Topology Canvas; \(3\) Distributed AI) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 349 Td (inference \(Transformers.js\), 2x image upscaling, WASM kernels, and partitioned matrix jobs;) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 336 Td (\(4\) Credit accounting, 0-100 reputation, and anti-fraud verification; \(5\) Open Developer API) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 323 Td (\(/api/v1/*\) with SHA-256 hashed keys.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 306 Td (3. Professional Organization & Adaptive Discovery) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 300 m 558 300 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 286 Td (Operating under the Infinity Dynasty framework, the Chief Intelligence Architect structured) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 273 Td (core engineering roles alongside dynamically discovered specialists needed for distributed) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 260 Td (browser AI:) Tj ET
+0.03 0.06 0.11 rg 54 223 504 30 re f
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 58.0 241.0 Td (Role / Specialist) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 226.0 241.0 Td (Department) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 394.0 241.0 Td (Primary Responsibility in) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 394.0 230.0 Td (Infinity Mesh) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 182 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 211.0 Td (Principal Systems Architect) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 211.0 Td (Strategy & Architecture) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 211.0 Td (Unified HTTP + Socket.IO) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 200.0 Td (coordination & partitioned job) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 189.0 Td (topology) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 141 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 170.0 Td (Distributed Scheduler Specialist) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 170.0 Td (Engineering & Dev) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 170.0 Td (Weighted node scoring,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 159.0 Td (battery/latency guards, retry) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 148.0 Td (queueing) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 100 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 129.0 Td (WebGPU / WASM / Worker Engineer) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 129.0 Td (Engineering & Dev) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 129.0 Td (Dedicated compute-worker.js,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 118.0 Td (inline WASM kernel, CPU) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 107.0 Td (throttling) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 44 m 558 44 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 32 Td (Beyond Boundaries. Beyond Time. | Infinity Dynasty) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.55 rg 500 32 Td (Page 1 of 7) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
+endobj
+8 0 obj
+<< /Length 6378 >>
+stream
+0.78 0.66 0.42 RG 1 w 54 756 m 558 756 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 762 Td (INFINITY MESH | CLOUD DYNASTY | PHASE 7 REPORT v3.1.0) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 704 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 733.0 Td (Browser AI & Media Engineer) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 733.0 Td (Research & Intelligence) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 733.0 Td (Transformers.js) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 722.0 Td (embeddings/classification & 2x) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 711.0 Td (Laplacian upscaling) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 674 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 692.0 Td (WebRTC & P2P Signaling Specialist) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 692.0 Td (Engineering & Dev) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 692.0 Td (Socket.IO offer/answer/ICE relay) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 681.0 Td (& DataChannel peer mesh) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 633 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 662.0 Td (Cybersecurity & Anti-Fraud Lead) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 662.0 Td (Testing, Security & Quality) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 662.0 Td (SHA-256 API keys, 256KB limits,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 651.0 Td (rate limiter, fraud heuristics,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 640.0 Td (XSS) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 592 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 621.0 Td (QA & Verification Director) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 621.0 Td (Testing, Security & Quality) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 621.0 Td (34-assertion E2E test suite) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 610.0 Td (\(tests/run-tests.js\) & audit) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 599.0 Td (logging) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 562 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 580.0 Td (PWA & UI/UX Designer) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 580.0 Td (Strategy & Architecture) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 580.0 Td (Cloud Dynasty dark UI, sw.js) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 569.0 Td (offline shell, Result Inspector) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 544 Td (4. Department Responsibilities) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 538 m 558 538 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 524 Td (Dept A \(Research & Intelligence\): Evaluated browser compute constraints, mobile battery) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 511 Td (throttling, Transformers.js execution profiles, and WebRTC NAT traversal boundaries.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 494 Td (Dept B \(Strategy & Creative Architecture\): Designed zero-account ephemeral UUID onboarding,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 481 Td (Cloud Dynasty visual hierarchy, Job Result Inspector, and Phase 1-7 evolution roadmap.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 464 Td (Dept C \(Engineering & Development\): Implemented backend/server.js,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 451 Td (backend/lib/{security,scheduler,persistence}.js, frontend/js/compute-worker.js, node.js,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 438 Td (dashboard.js, and sw.js.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 421 Td (Dept D \(Testing, Security & Quality\): Built 34 automated assertions, input/payload) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 408 Td (validation, SHA-256 key hashing, rate limiting, and anti-fraud audit logging.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 391 Td (Dept E \(Production & Execution Management\): Synchronized package scripts, atomic) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 378 Td (persistence, documentation suite, and verification reports.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 361 Td (5. Research Findings & Architectural Decisions) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 355 m 558 355 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 341 Td (Decision 1 -- Unified Coordinator vs. Split Servers: Consolidated split server variants into) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 328 Td (backend/server.js sharing one handleJobCompletion\(\) pipeline so HTTP polling and Socket.IO) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 315 Td (workers receive identical fraud detection, retry handling, reputation updates, and) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 302 Td (partitioned parent aggregation.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 285 Td (Decision 2 -- Off-Thread Web Worker + Main-Thread Canvas/Transformers: CPU matrix) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 272 Td (multiplication, inline WASM binary execution, and lexical tiny-LLM tasks run inside) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 259 Td (frontend/js/compute-worker.js to prevent UI freezes, while 2x Canvas upscaling and) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 246 Td (Transformers.js execute in the node runtime with explicit battery/CPU consent controls.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 229 Td (Decision 3 -- Atomic File Persistence: State snapshots \(credits, reputation, hashed API keys,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 216 Td (audit logs\) write to data/mesh-state.json.tmp before atomic rename to prevent corruption) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 203 Td (during crashes.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 186 Td (6. System Architecture) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 180 m 558 180 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 166 Td (Topology: [PWA Control Center \(dashboard.js\)] <-- REST + Socket.IO --> [Express + Socket.IO) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 153 Td (Coordinator \(0.0.0.0:3000\)] <-- Socket.IO / HTTP Polling --> [Volunteer Node Client \(node.js) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 140 Td (+ compute-worker.js\)]. Optional peer-to-peer RTCPeerConnection DataChannels are signaled via) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 127 Td (the coordinator and visualized on #swarm-canvas.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 110 Td (Backend Modules: backend/lib/security.js \(149 lines\), backend/lib/scheduler.js \(122 lines\),) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 97 Td (backend/lib/persistence.js \(56 lines\), and backend/server.js \(1010 lines\).) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 44 m 558 44 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 32 Td (Beyond Boundaries. Beyond Time. | Infinity Dynasty) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.55 rg 500 32 Td (Page 2 of 7) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 8528 >>
+stream
+0.78 0.66 0.42 RG 1 w 54 756 m 558 756 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 762 Td (INFINITY MESH | CLOUD DYNASTY | PHASE 7 REPORT v3.1.0) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 735 Td (7. Technical Specifications) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 729 m 558 729 l S
+0.03 0.06 0.11 rg 54 706 504 19 re f
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 58.0 713.0 Td (Subsystem) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 226.0 713.0 Td (Implementation Detail) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 394.0 713.0 Td (Measured / Configured Bounds) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 676 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 694.0 Td (HTTP + WebSocket Server) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 694.0 Td (Express 4.21 + Socket.IO 4.8 on) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 683.0 Td (0.0.0.0:3000) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 694.0 Td (1 MB JSON limit; 256 KB job) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 683.0 Td (payload limit) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 646 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 664.0 Td (Rate Limiter) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 664.0 Td (Sliding window in) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 653.0 Td (backend/lib/security.js) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 664.0 Td (240 req / 60s on /api/*;) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 653.0 Td (X-RateLimit-* headers) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 605 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 634.0 Td (Allowed Job Types) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 634.0 Td (10 validated workload types) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 634.0 Td (cpu, wasm, webgpu, image,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 623.0 Td (upscale, llm-tiny, embedding,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 612.0 Td (classify, video, partitioned) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 575 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 593.0 Td (Weighted Scheduler) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 593.0 Td (scoreNodeForJob\(\) in scheduler.js) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 593.0 Td (45s heartbeat TTL; priority 1-10;) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 582.0 Td (failed-node penalty -50) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 545 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 563.0 Td (API Key Security) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 563.0 Td (POST /api/v1/keys \(im_* prefix\)) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 563.0 Td (SHA-256 digest stored; HTTP 401) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 552.0 Td (on invalid X-API-Key) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 515 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 533.0 Td (Compute Worker) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 533.0 Td (frontend/js/compute-worker.js) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 533.0 Td (Off-thread Float64 matrix, inline) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 522.0 Td (WASM bytes, benchmark) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 485 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 503.0 Td (Image Upscaling) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 503.0 Td (Canvas 2x bilinear + Laplacian) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 492.0 Td (sharpen) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 503.0 Td (Client-side resize before upload;) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 492.0 Td (DataURL output preview) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 467 Td (8. Feature Analysis & Classification) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 461 m 558 461 l S
+0.03 0.06 0.11 rg 54 438 504 19 re f
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 58.0 445.0 Td (Feature) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 226.0 445.0 Td (Classification) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 394.0 445.0 Td (Status in v3.1.0) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 408 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 426.0 Td (Zero-account volunteer onboarding) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 415.0 Td (& consent controls) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 426.0 Td (Essential) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 426.0 Td (Implemented) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 415.0 Td (\(Start/Pause/Resume/Stop/Leave\)) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 378 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 396.0 Td (Weighted capability scheduling &) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 385.0 Td (battery auto-pause) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 396.0 Td (Essential) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 396.0 Td (Implemented \(minBattery,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 385.0 Td (allowedTypes, pingMs\)) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 348 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 366.0 Td (Partitioned multi-node jobs &) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 355.0 Td (parent aggregation) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 366.0 Td (Recommended) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 366.0 Td (Implemented \(2-8 parts,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 355.0 Td (aggregatedChecksum\)) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 318 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 336.0 Td (Transformers.js AI & 2x Canvas) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 325.0 Td (image upscaling) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 336.0 Td (Recommended) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 336.0 Td (Implemented \(with Job Result) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 325.0 Td (Inspector preview\)) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 288 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 306.0 Td (WebRTC DataChannel P2P mesh) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 295.0 Td (overlay) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 306.0 Td (Advanced) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 306.0 Td (Signaling + DataChannel) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 295.0 Td (implemented; TURN external) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 258 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 276.0 Td (Quorum > 1 multi-node consensus) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 265.0 Td (verification) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 276.0 Td (Future Expansion) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 276.0 Td (Field validated \(1-3\); full) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 265.0 Td (quorum diff pending) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 240 Td (9. Development Workflow & Parallel Workstreams) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 234 m 558 234 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 220 Td (Work was decomposed into coordinated streams: \(W1\) Backend Modularization & Security) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 207 Td (Hardening; \(W2\) Weighted Scheduler & Partition Aggregation; \(W3\) Volunteer Web Worker, WASM) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 194 Td (Kernel & 2x Upscaler; \(W4\) Dashboard Inspector, Analytics, Swarm P2P Overlay & PWA Service) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 181 Td (Worker; \(W5\) 34-Assertion E2E Test Harness & Documentation Sync.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 164 Td (10. Parallel Task Dependency Matrix) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 158 m 558 158 l S
+0.03 0.06 0.11 rg 54 135 504 19 re f
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 58.0 142.0 Td (Stream ID) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 184.0 142.0 Td (Responsible Specialists) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 310.0 142.0 Td (Key Output) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 436.0 142.0 Td (Validation) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 105 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 123.0 Td (W1-SEC) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 184.0 123.0 Td (Security & Backend Leads) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 123.0 Td (backend/lib/security.js) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 112.0 Td (+ audit routes) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 436.0 123.0 Td (400/401/429/404 test) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 436.0 112.0 Td (cases) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 75 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 93.0 Td (W2-SCH) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 184.0 93.0 Td (Distributed Systems Lead) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 93.0 Td (backend/lib/scheduler.js) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 82.0 Td (+ retry flow) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 436.0 93.0 Td (Partition & retry E2E) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 436.0 82.0 Td (tests) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 44 m 558 44 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 32 Td (Beyond Boundaries. Beyond Time. | Infinity Dynasty) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.55 rg 500 32 Td (Page 3 of 7) Tj ET
+endstream
+endobj
+11 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 7284 >>
+stream
+0.78 0.66 0.42 RG 1 w 54 756 m 558 756 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 762 Td (INFINITY MESH | CLOUD DYNASTY | PHASE 7 REPORT v3.1.0) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 715 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 733.0 Td (W3-WRK) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 184.0 733.0 Td (WebGPU/WASM & Media) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 184.0 722.0 Td (Leads) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 733.0 Td (compute-worker.js + 2x) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 722.0 Td (upscaler) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 436.0 733.0 Td (Live browser worker &) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 436.0 722.0 Td (ping) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 685 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 703.0 Td (W4-PWA) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 184.0 703.0 Td (UI/UX & Frontend Leads) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 703.0 Td (dashboard.js inspector +) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 692.0 Td (sw.js + SVG icon) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 436.0 703.0 Td (XSS escape & manifest) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 436.0 692.0 Td (check) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 655 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 673.0 Td (W5-QA) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 184.0 673.0 Td (QA & Documentation Leads) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 673.0 Td (tests/run-tests.js +) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 310.0 662.0 Td (Markdown/DOCX/PDF) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 436.0 673.0 Td (npm test: 34/34 passed) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 637 Td (11. Innovation Proposals \(Omega Lab\)) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 631 m 558 631 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 617 Td (Level 1 \(Practical -- Implemented\): Explicit battery-threshold auto-pause \(minBattery\) paired) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 604 Td (with RTT ping and worker benchmark ops inside scheduler scoring so mobile devices never) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 591 Td (drain below safe thresholds.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 574 Td (Level 2 \(Advanced -- Partially Implemented\): Hybrid Coordinator + WebRTC DataChannel peer) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 561 Td (meshing signaled over Socket.IO with live dashed violet edge telemetry on the Swarm Canvas.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 544 Td (Level 3 \(Experimental -- Future Roadmap\): Multi-node quorum result diffing \(quorum > 1\) and) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 531 Td (chunked WebGPU LLM pipeline parallelism across heterogeneous mobile/laptop peers.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 514 Td (12. Diagrams & Visualizations Summary) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 508 m 558 508 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 494 Td (1. System Topology: Control Center & Volunteer Nodes communicate via Express REST +) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 481 Td (Socket.IO Coordinator, backed by Security/Scheduler/Persistence modules and optional WebRTC) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 468 Td (P2P DataChannels.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 451 Td (2. Job Lifecycle Flowchart: Submit -> Validate \(256KB/allowlist\) -> Priority Enqueue ->) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 438 Td (Partition \(optional 2-8 parts\) -> Weighted Claim/Assign -> Progress \(0-100%\) -> Fraud Check) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 425 Td (-> Retry \(if non-fraud fail\) or Credit/Reputation Reward -> Parent Aggregation.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 408 Td (3. Live Visualization: #swarm-canvas renders coordinator hub, active compute links, node) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 395 Td (reputation tiers, and dashed WebRTC P2P mesh edges in real time.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 378 Td (13. Simulation & What-If Scenarios) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 372 m 558 372 l S
+0.03 0.06 0.11 rg 54 349 504 19 re f
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 58.0 356.0 Td (Scenario) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 226.0 356.0 Td (Trigger Condition) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 394.0 356.0 Td (Observed / Designed Mitigation) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 308 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 337.0 Td (Node Abrupt Disconnect) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 337.0 Td (Browser tab closed or heartbeat >) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 326.0 Td (45s) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 337.0 Td (Sweep marks offline & re-queues) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 326.0 Td (active job; /api/nodes/leave) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 315.0 Td (cleans immediately) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 278 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 296.0 Td (Mobile Low Battery) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 296.0 Td (Unplugged & batteryLevel <) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 285.0 Td (minBattery) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 296.0 Td (Node auto-pauses; scheduler) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 285.0 Td (scoreNodeForJob\(\) returns -1) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 237 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 266.0 Td (Malicious Empty Result) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 266.0 Td (Worker submits empty/null result) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 266.0 Td (checkFraud\(\) emits high-severity) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 255.0 Td (empty_result; awards 0 credits &) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 244.0 Td (logs audit) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 196 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 225.0 Td (Transient Worker Failure) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 225.0 Td (success: false with attempt <=) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 214.0 Td (maxRetries) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 225.0 Td (Job automatically re-queues with) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 214.0 Td (failedNodes penalty \(-50\) on) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 203.0 Td (prior node) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 155 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 184.0 Td (Public API Abuse) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 184.0 Td (> 240 requests / 60s or invalid) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 173.0 Td (X-API-Key) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 184.0 Td (Sliding window returns HTTP 429;) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 173.0 Td (invalid v1 key returns HTTP 401 +) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 162.0 Td (audit entry) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 137 Td (14. Performance & Energy Analysis) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 131 m 558 131 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 117 Td (Offloading CPU matrix loops and WASM execution to compute-worker.js prevents main-thread UI) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 104 Td (blocking. The CPU limit slider \(10%-100%\) introduces cooperative yield duty-cycling in) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 91 Td (matrix tasks to reduce sustained thermal load on mobile SoCs.) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 44 m 558 44 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 32 Td (Beyond Boundaries. Beyond Time. | Infinity Dynasty) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.55 rg 500 32 Td (Page 4 of 7) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 7135 >>
+stream
+0.78 0.66 0.42 RG 1 w 54 756 m 558 756 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 762 Td (INFINITY MESH | CLOUD DYNASTY | PHASE 7 REPORT v3.1.0) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 735 Td (Client-side image resizing before job submission caps serialized payloads well under the 256) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 722 Td (KB coordinator limit, conserving mobile upload bandwidth. No fabricated energy percentage) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 709 Td (savings are claimed; thermal/battery gains depend on user-selected CPU limits and minBattery) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 696 Td (thresholds.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 679 Td (15. Security & Risk Assessment) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 673 m 558 673 l S
+0.03 0.06 0.11 rg 54 650 504 19 re f
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 58.0 657.0 Td (Finding / Control) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 226.0 657.0 Td (Severity) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 394.0 657.0 Td (Status & Evidence) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 609 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 638.0 Td (XSS Prevention via escapeHtml\(\)) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 638.0 Td (HIGH) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 638.0 Td (Mitigated in dashboard.js and) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 627.0 Td (node.js for node names, IDs, and) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 616.0 Td (logs) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 568 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 597.0 Td (Developer API Key Hashing) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 597.0 Td (HIGH) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 597.0 Td (Mitigated: SHA-256 digests stored) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 586.0 Td (in apiKeys map; raw key shown) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 575.0 Td (once) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 527 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 556.0 Td (Anti-Fraud Result Verification) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 556.0 Td (MEDIUM) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 556.0 Td (Mitigated: empty_result,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 545.0 Td (too_fast, duplicate_result,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 534.0 Td (low_reputation signals) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 486 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 515.0 Td (Symmetric NAT WebRTC Traversal) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 515.0 Td (MEDIUM) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 515.0 Td (External Boundary: Requires) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 504.0 Td (external TURN server beyond) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 493.0 Td (public STUN) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 445 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 474.0 Td (Single-Instance Coordinator State) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 474.0 Td (LOW) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 474.0 Td (External Boundary: Atomic JSON) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 463.0 Td (persistence; multi-region needs) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 452.0 Td (PostgreSQL/Redis) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 427 Td (16. Independent Quality Audit & Verified Test Results) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 421 m 558 421 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 407 Td (Automated verification via npm test executes 33 unit & compute-worker tests \(tests/unit-) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 394 Td (tests.js\) and 66 E2E integration tests against live http://127.0.0.1:3000 \(tests/run-) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 381 Td (tests.js\) for 99 passed, 0 failed, alongside node --check syntax checks across all 12 JS) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 368 Td (files:) Tj ET
+0.03 0.06 0.11 rg 54 342 504 19 re f
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 58.0 349.0 Td (Suite) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 226.0 349.0 Td (Assertions Verified) Tj ET
+BT /F2 8.5 Tf 0.78 0.66 0.42 rg 394.0 349.0 Td (Result) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 301 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 330.0 Td ([Unit] security / scheduler /) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 319.0 Td (persistence / worker / bus) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 330.0 Td (API keys, rate limit, SSRF,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 319.0 Td (timeoutMs, fraud, scoring, WASM,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 308.0 Td (batch, nodeHistory, bus isolation) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 330.0 Td (33/33 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 260 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 289.0 Td ([1] Health & Stats) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 289.0 Td (HTTP 200, Cloud Dynasty brand,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 278.0 Td (rate limits, storage & clusterBus) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 267.0 Td (metadata) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 289.0 Td (6/6 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 230 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 248.0 Td ([2] Validation & API 404) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 248.0 Td (400 on invalid job type, JSON 404) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 237.0 Td (on unknown /api/* route) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 248.0 Td (2/2 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 189 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 218.0 Td ([3] HTTP Node Lifecycle) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 218.0 Td (Register, heartbeat pause/resume,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 207.0 Td (WASM claim, progress, credit) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 196.0 Td (award) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 218.0 Td (7/7 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 148 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 177.0 Td ([4] Partitioned Aggregation) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 177.0 Td (2-part child spawn, dual claims,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 166.0 Td (parent aggregatedChecksum) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 155.0 Td (synthesis) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 177.0 Td (4/4 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 107 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 136.0 Td ([5] Retry & Anti-Fraud) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 136.0 Td (Failed job re-queue, empty_result) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 125.0 Td (0-credit penalty, clean node) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 114.0 Td (leave) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 136.0 Td (5/5 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 77 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 95.0 Td ([6] Swarm, Analytics & API v1) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 95.0 Td (Swarm viz, analytics, audit log,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 84.0 Td (OpenAPI 3.0.3, hashed key 401/201) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 95.0 Td (9/9 Passed) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 44 m 558 44 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 32 Td (Beyond Boundaries. Beyond Time. | Infinity Dynasty) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.55 rg 500 32 Td (Page 5 of 7) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 16 0 R >>
+endobj
+16 0 obj
+<< /Length 6581 >>
+stream
+0.78 0.66 0.42 RG 1 w 54 756 m 558 756 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 762 Td (INFINITY MESH | CLOUD DYNASTY | PHASE 7 REPORT v3.1.0) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 704 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 733.0 Td ([7] Socket.IO Real-Time Cycle) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 733.0 Td (WebSocket node:register,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 722.0 Td (node:registered, job:assign,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 711.0 Td (job:result) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 733.0 Td (2/2 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 663 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 692.0 Td ([8] Quorum & Signed Webhooks) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 692.0 Td (SSRF URL guard, quorum=3 2/3) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 681.0 Td (majority + dissent audit, HMAC) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 670.0 Td (webhook POST) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 692.0 Td (10/10 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 622 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 651.0 Td ([9] Replay, Ownership & Telemetry) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 651.0 Td (409 replay block, 403 unassigned) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 640.0 Td (block, /api/analytics/history) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 629.0 Td (samples) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 651.0 Td (4/4 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 581 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 610.0 Td ([10] Node History & Batch AI) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 610.0 Td (GET /api/nodes/:nodeId/history) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 599.0 Td (\(200 & 404\) & batch llm-tiny job) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 588.0 Td (flow) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 610.0 Td (4/4 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 551 504 30 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 569.0 Td ([11] Timeout Recovery & Key) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 558.0 Td (Revocation) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 569.0 Td (Running timeoutMs recovery, node) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 558.0 Td (freeing, GET/DELETE /api/v1/keys) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 569.0 Td (7/7 Passed) Tj ET
+0.85 0.87 0.91 RG 0.4 w 54 510 504 41 re S
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 58.0 539.0 Td ([12] Metrics, Cancel & Badges) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 539.0 Td (GET /api/metrics Prometheus text,) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 528.0 Td (POST /api/jobs/:id/cancel) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 226.0 517.0 Td (\(200/409/404\), badges) Tj ET
+BT /F1 8.5 Tf 0.15 0.16 0.20 rg 394.0 539.0 Td (6/6 Passed) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 492 Td (17. Implementation Roadmap \(Phase 7 -> Phase Infinity\)) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 486 m 558 486 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 472 Td (Completed \(Phases 1-7+, v3.6.0\): Foundation PWA, HTTP + Socket.IO coordination,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 459 Td (Transformers.js AI \(single & batch\), WASM kernel, WebGPU WGSL shader + worker fallback, 2x) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 446 Td (Canvas upscaling, weighted scheduler, running-job timeout sweep, job cancellation,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 433 Td (Prometheus metrics, partitioned aggregation, retries, SHA-256 key) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 420 Td (issuance/listing/revocation, rate limits, replay/ownership guards, Quorum \(1-3\) consensus,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 407 Td (HMAC webhooks, telemetry trend chart, persisted per-node contribution history, verified) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 394 Td (badges, Wake Lock / Data-Saver / visibility awareness, pg-store.js, cluster-bus.js relay,) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 381 Td (Dockerfile + docker-compose.yml, GitHub Actions CI, and 99 verified tests.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 364 Td (Next Horizon \(Phase Infinity\): External TURN relay infrastructure for symmetric NATs, live) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 351 Td (Postgres/Redis multi-instance cluster deployment, and quantized WebGPU LLM layer sharding.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 334 Td (18. Resource Requirements) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 328 m 558 328 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 314 Td (Current Runtime: Node.js 22+ \(Express, Socket.IO, CORS, UUID\), modern Chromium/Android) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 301 Td (browser for volunteer nodes \(Web Workers, Canvas, WebAssembly, optional WebGPU/WebRTC\), and) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 288 Td (local disk storage for data/mesh-state.json \(or Dockerfile container deployment\).) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 271 Td (Production Scaling Additions \(External\): HTTPS/TLS termination \(required by mobile browsers) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 258 Td (for WebGPU, Service Workers, and Battery APIs\), external TURN server for strict mobile) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 245 Td (carrier NATs, and PostgreSQL/Redis for multi-coordinator horizontal scaling.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 228 Td (19. Final Recommendations) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 222 m 558 222 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 208 Td (1. Deploy behind HTTPS TLS termination so mobile Android PWAs unlock full Service Worker) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 195 Td (offline caching and WebRTC/WebGPU capabilities.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 178 Td (2. Provision an external coturn \(TURN\) server before relying on direct peer-to-peer WebRTC) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 165 Td (chunk transfers across cellular carrier networks.) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 148 Td (3. Set quorum=2 or quorum=3 and a persistent WEBHOOK_SECRET env variable for critical) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 135 Td (developer workloads.) Tj ET
+BT /F2 12 Tf 0.10 0.10 0.18 rg 54 118 Td (20. Future Expansion) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 112 m 558 112 l S
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 98 Td (Phase Infinity expands Infinity Mesh toward distributed WebGPU LoRA/quantized LLM layer) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 85 Td (sharding, multi-frame AI video restoration pipelines, developer TypeScript/Python SDK) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 44 m 558 44 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 32 Td (Beyond Boundaries. Beyond Time. | Infinity Dynasty) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.55 rg 500 32 Td (Page 6 of 7) Tj ET
+endstream
+endobj
+17 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 18 0 R >>
+endobj
+18 0 obj
+<< /Length 474 >>
+stream
+0.78 0.66 0.42 RG 1 w 54 756 m 558 756 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 762 Td (INFINITY MESH | CLOUD DYNASTY | PHASE 7 REPORT v3.1.0) Tj ET
+BT /F1 9.5 Tf 0.15 0.16 0.20 rg 54 735 Td (packages built atop /api/v1/openapi.json, and federated regional coordinators.) Tj ET
+0.85 0.87 0.91 RG 0.5 w 54 44 m 558 44 l S
+BT /F1 8 Tf 0.45 0.48 0.55 rg 54 32 Td (Beyond Boundaries. Beyond Time. | Infinity Dynasty) Tj ET
+BT /F1 8 Tf 0.45 0.48 0.55 rg 500 32 Td (Page 7 of 7) Tj ET
+endstream
+endobj
+xref
+0 19
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000161 00000 n 
+0000000231 00000 n 
+0000000306 00000 n 
+0000000442 00000 n 
+0000006262 00000 n 
+0000006398 00000 n 
+0000012828 00000 n 
+0000012965 00000 n 
+0000021546 00000 n 
+0000021684 00000 n 
+0000029021 00000 n 
+0000029159 00000 n 
+0000036347 00000 n 
+0000036485 00000 n 
+0000043119 00000 n 
+0000043257 00000 n 
+trailer
+<< /Size 19 /Root 1 0 R >>
+startxref
+43783
+%%EOF

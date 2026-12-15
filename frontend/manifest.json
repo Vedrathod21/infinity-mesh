@@ -1,7 +1,7 @@
 {
-  "name": "Infinity Mesh",
-  "short_name": "Infinity Mesh",
-  "description": "Mobile Volunteer Inference Grid — Cloud Dynasty",
+  "name": "Cloud Dynasty · Infinity Mesh",
+  "short_name": "Cloud Dynasty",
+  "description": "Infinity Mesh — Distributed AI Inference Grid · Cloud Dynasty: Beyond Boundaries, Beyond Time.",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#030509",
@@ -9,9 +9,9 @@
   "orientation": "any",
   "icons": [
     {
-      "src": "/icons/icon-192.png",
+      "src": "/icons/icon-192.svg",
       "sizes": "192x192",
-      "type": "image/png",
+      "type": "image/svg+xml",
       "purpose": "any maskable"
     }
   ]

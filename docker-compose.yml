@@ -1,0 +1,61 @@
+services:
+  coordinator:
+    build: .
+    container_name: infinity-mesh-coordinator
+    ports:
+      - "3000:3000"
+    environment:
+      PORT: "3000"
+      INSTANCE_ID: "coord-01"
+      STORAGE_DRIVER: "${STORAGE_DRIVER:-json}"
+      CLUSTER_BUS: "${CLUSTER_BUS:-in-memory}"
+      WEBHOOK_SECRET: "${WEBHOOK_SECRET:-change-this-32-char-webhook-secret}"
+      DATABASE_URL: "postgres://infinity:infinity@postgres:5432/infinity_mesh"
+      REDIS_URL: "redis://redis:6379"
+    volumes:
+      - mesh_data:/app/data
+    depends_on:
+      postgres:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  postgres:
+    image: postgres:16-alpine
+    container_name: infinity-mesh-postgres
+    environment:
+      POSTGRES_USER: infinity
+      POSTGRES_PASSWORD: infinity
+      POSTGRES_DB: infinity_mesh
+    ports:
+      - "5432:5432"
+    volumes:
+      - ./backend/lib/postgres-schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U infinity -d infinity_mesh"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    container_name: infinity-mesh-redis
+    command: ["redis-server", "--appendonly", "yes"]
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+    restart: unless-stopped
+
+volumes:
+  mesh_data:
+  pg_data:
+  redis_data:

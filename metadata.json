@@ -1,0 +1,5 @@
+{
+  "name": "Infinity Mesh",
+  "description": "Infinity Mesh — Mobile Volunteer Inference Grid. Cloud Dynasty control center for collaborative distributed AI infrastructure.",
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

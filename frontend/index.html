@@ -4,136 +4,328 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="theme-color" content="#030509" />
-  <meta name="description" content="Infinity Mesh — Mobile Volunteer Inference Grid. Cloud Dynasty." />
-  <title>Infinity Mesh · Control Center · Cloud Dynasty</title>
+  <meta name="description" content="Cloud Dynasty · Infinity Mesh — Beyond Boundaries, Beyond Time. Mobile Volunteer Inference Grid." />
+  <title>Cloud Dynasty · Infinity Mesh</title>
   <link rel="manifest" href="/manifest.json" />
+  <link rel="icon" type="image/svg+xml" href="/icons/icon-192.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600&family=Space+Grotesk:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/css/dynasty.css" />
 </head>
 <body>
+  <div id="celestial-progress" class="celestial-progress" aria-hidden="true"></div>
+
   <header class="header">
     <div class="container header-inner">
       <a href="/" class="logo">
-        <span class="logo-mark">∞</span>
-        Infinity Mesh
+        <span class="dynasty-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="30" height="30" fill="none">
+            <circle cx="32" cy="32" r="28" stroke="#315D91" stroke-width="1.5" opacity="0.7" />
+            <circle class="orbit-ring" cx="32" cy="32" r="22" stroke="#AAB7C8" stroke-width="1.2" stroke-dasharray="6 4" opacity="0.85" />
+            <polygon points="32,10 52,32 32,54 12,32" stroke="#C8A96B" stroke-width="1.5" />
+            <path d="M19 32 C24 24, 29 24, 32 32 C35 40, 40 40, 45 32 C40 24, 35 24, 32 32 C29 40, 24 40, 19 32 Z" stroke="#F4F3EF" stroke-width="1.6" />
+          </svg>
+        </span>
+        Cloud Dynasty
       </a>
-      <nav class="nav">
-        <a href="/" class="active">Control Center</a>
-        <a href="/node.html">Join as Node</a>
-        <a href="#jobs">Jobs</a>
-        <a href="#network">Network</a>
+      <nav class="nav" aria-label="Primary Navigation">
+        <a href="#identity">Identity</a>
+        <a href="#empire">Empire</a>
+        <a href="#jobs">Creation</a>
+        <a href="#vision">Vision</a>
+        <a href="#legacy">Legacy</a>
       </nav>
+      <div class="header-cta">
+        <a href="/node.html" class="btn btn-primary">Join as Node</a>
+      </div>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <!-- PILLAR 01 · THE ENTRANCE -->
+    <section class="hero pillar-section" id="entrance">
       <div class="container">
-        <p class="hero-tagline">Cloud Dynasty · Beyond Boundaries</p>
-        <h1>Mobile Volunteer<br><span class="gold">Inference Grid</span></h1>
-        <p>Transform unused computing power from Android phones, old laptops and browsers into a collaborative distributed AI infrastructure.</p>
-        <div class="flex gap-2 justify-between" style="justify-content:center;flex-wrap:wrap;">
+        <div class="hero-crest" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="38" height="38" fill="none">
+            <circle class="orbit-ring" cx="32" cy="32" r="26" stroke="#AAB7C8" stroke-width="1.2" stroke-dasharray="5 5" opacity="0.75" />
+            <polygon points="32,8 54,32 32,56 10,32" stroke="#C8A96B" stroke-width="1.5" />
+            <path d="M18 32 C23 23, 29 23, 32 32 C35 41, 41 41, 46 32 C41 23, 35 23, 32 32 C29 41, 23 41, 18 32 Z" stroke="#F4F3EF" stroke-width="1.6" />
+          </svg>
+        </div>
+        <p class="hero-tagline">01 · The Entrance · Beyond Boundaries, Beyond Time</p>
+        <h1>Infinity Mesh <span class="editorial-italic gold">Sovereign Grid</span></h1>
+        <p>Built on Vision, United by Purpose, Defined by Infinity. Transform unused computing capacity across Android smartphones, laptops, and browsers into a global distributed AI inference dynasty.</p>
+        <div class="flex gap-2" style="justify-content:center;flex-wrap:wrap;">
           <a href="/node.html" class="btn btn-primary">Become a Volunteer Node</a>
           <button id="btn-submit-demo" class="btn btn-ghost">Submit Demo Job</button>
         </div>
+
+        <div class="grid-4 mt-4" id="stats-grid">
+          <div class="card card-glass">
+            <div class="stat-value" id="stat-nodes">0</div>
+            <div class="stat-label">Online Nodes</div>
+          </div>
+          <div class="card card-glass">
+            <div class="stat-value" id="stat-jobs">0</div>
+            <div class="stat-label">Active Jobs</div>
+          </div>
+          <div class="card card-glass">
+            <div class="stat-value" id="stat-completed">0</div>
+            <div class="stat-label">Completed</div>
+          </div>
+          <div class="card card-glass">
+            <div class="stat-value" id="stat-credits">0</div>
+            <div class="stat-label">Total Credits</div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section class="container mb-3">
-      <div class="grid-4" id="stats-grid">
-        <div class="card card-glass">
-          <div class="stat-value" id="stat-nodes">0</div>
-          <div class="stat-label">Online Nodes</div>
+    <!-- PILLAR 02 · THE IDENTITY -->
+    <section class="container pillar-section" id="identity">
+      <div class="pillar-header">
+        <div class="pillar-title-group">
+          <span class="pillar-marker">02</span>
+          <h2>The DNA of a Dynasty</h2>
         </div>
-        <div class="card card-glass">
-          <div class="stat-value" id="stat-jobs">0</div>
-          <div class="stat-label">Active Jobs</div>
+        <span class="label">Founding Philosophy</span>
+      </div>
+      <div class="manifesto-grid">
+        <div>
+          <p class="label gold mb-1">We Were Never Made to Fit the Sky</p>
+          <p class="founding-statement">We were made to <span class="editorial-italic gold">redefine infinity</span>.</p>
+          <p class="muted mt-2" style="max-width:540px;">Infinite Possibilities, One Eternal Dynasty. Every volunteer device contributes on explicit human consent with transparent accounting and cryptographic verification.</p>
         </div>
-        <div class="card card-glass">
-          <div class="stat-value" id="stat-completed">0</div>
-          <div class="stat-label">Completed</div>
-        </div>
-        <div class="card card-glass">
-          <div class="stat-value" id="stat-credits">0</div>
-          <div class="stat-label">Total Credits</div>
+        <div class="principle-row">
+          <div class="principle-item">
+            <div class="principle-title">Eternal</div>
+            <div class="muted" style="font-size:0.86rem;">Timeless architecture crafted beyond fleeting cycles.</div>
+          </div>
+          <div class="principle-item">
+            <div class="principle-title">Celestial</div>
+            <div class="muted" style="font-size:0.86rem;">A global constellation of collaborative edge compute.</div>
+          </div>
+          <div class="principle-item">
+            <div class="principle-title">Sovereign</div>
+            <div class="muted" style="font-size:0.86rem;">Zero-account participation with strict volunteer control.</div>
+          </div>
+          <div class="principle-item">
+            <div class="principle-title">Intelligent</div>
+            <div class="muted" style="font-size:0.86rem;">Weighted capability scheduling, quorum consensus, and WASM/WebGPU speed.</div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="container mb-3" id="jobs">
-      <div class="flex justify-between items-center mb-2">
-        <h2>Job Control</h2>
+    <!-- PILLAR 03 · THE EMPIRE -->
+    <section class="container pillar-section" id="empire">
+      <div class="pillar-header">
+        <div class="pillar-title-group">
+          <span class="pillar-marker">03</span>
+          <h2>The Ecosystem</h2>
+        </div>
+        <span class="label">Live Network &amp; Swarm Topology</span>
+      </div>
+
+      <div class="card mb-3" id="network">
+        <div class="flex justify-between items-center mb-2">
+          <span class="label">Active Volunteer Constellation</span>
+          <span class="muted" style="font-size:0.78rem;">Real-time device telemetry</span>
+        </div>
+        <div id="node-list">
+          <p class="muted" style="font-size:0.85rem;">Waiting for volunteer nodes to connect…</p>
+        </div>
+      </div>
+
+      <div id="swarm">
+        <div class="card" style="padding:0;overflow:hidden;">
+          <canvas id="swarm-canvas" width="960" height="360" style="width:100%;height:auto;display:block;background:#030509;"></canvas>
+        </div>
+        <div class="mt-2 muted" style="font-size:0.78rem;" id="swarm-legend">Gold = high reputation · Blue = AI capable · Violet = WebGPU · Pulse = busy</div>
+      </div>
+    </section>
+
+    <!-- PILLAR 04 · THE CREATION -->
+    <section class="container pillar-section" id="jobs">
+      <div class="pillar-header">
+        <div class="pillar-title-group">
+          <span class="pillar-marker">04</span>
+          <h2>Ideas Into Reality</h2>
+        </div>
         <span class="label">Submit · Distribute · Verify</span>
       </div>
       <div class="grid-2">
         <div class="card">
           <form id="job-form">
             <div class="form-group">
-              <label>Job Type</label>
+              <label for="job-type">Job Type</label>
               <select id="job-type">
                 <option value="embedding">AI Embedding (Transformers.js)</option>
                 <option value="classify">AI Sentiment Classify</option>
                 <option value="cpu">CPU Intensive (Matrix)</option>
-                <option value="partitioned">Partitioned CPU (Phase 6)</option>
+                <option value="partitioned">Partitioned CPU (Multi-Node)</option>
                 <option value="image">Image Processing</option>
                 <option value="upscale">Image Upscale Proxy</option>
-                <option value="video">Video Job Stub (Phase 6)</option>
-                <option value="wasm">WASM Compute</option>
+                <option value="video">Video Frame Processing</option>
+                <option value="wasm">WASM Kernel Compute</option>
+                <option value="webgpu">WebGPU WGSL Matrix Shader</option>
                 <option value="llm-tiny">Tiny Text Transform</option>
               </select>
             </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="job-priority">Priority (1–10)</label>
+                <input type="number" id="job-priority" min="1" max="10" value="5" />
+              </div>
+              <div class="form-group">
+                <label for="job-parts">Parts (if Partitioned)</label>
+                <input type="number" id="job-parts" min="2" max="8" value="3" />
+              </div>
+            </div>
+            <div class="grid-2">
+              <div class="form-group">
+                <label for="job-quorum">Quorum Verification</label>
+                <select id="job-quorum">
+                  <option value="1" selected>1 Node (Standard)</option>
+                  <option value="2">2 Nodes (2/2 Consensus)</option>
+                  <option value="3">3 Nodes (2/3 Majority)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="job-webhook">Webhook URL (optional)</label>
+                <input type="url" id="job-webhook" placeholder="https://example.com/hook" maxlength="512" />
+              </div>
+            </div>
             <div class="form-group">
-              <label>Payload / Input</label>
-              <textarea id="job-payload" rows="3" placeholder='{"size": 256} or text / image description'>{"size": 128, "iterations": 3}</textarea>
+              <label for="job-payload">Payload / Input</label>
+              <textarea id="job-payload" rows="3" placeholder='{"size": 128} or {"items": ["text 1", "text 2"]} or text'>{"size": 96, "iterations": 2}</textarea>
+            </div>
+            <div class="form-group">
+              <label for="job-image-input">Optional Image Input (for Image / Upscale)</label>
+              <input type="file" id="job-image-input" accept="image/*" />
             </div>
             <button type="submit" class="btn btn-primary" style="width:100%;">Submit Job to Swarm</button>
           </form>
         </div>
         <div class="card">
-          <div class="label mb-2">Recent Jobs</div>
-          <div id="job-list" style="max-height:260px;overflow-y:auto;">
+          <div class="flex justify-between items-center mb-2">
+            <span class="label">Recent Jobs (Click to inspect result)</span>
+          </div>
+          <div id="job-list" style="max-height:300px;overflow-y:auto;">
             <p class="muted" style="font-size:0.85rem;">No jobs yet. Submit one to begin.</p>
+          </div>
+          <div id="job-inspector" class="hidden mt-2" style="border-top:1px solid var(--cd-border);padding-top:0.85rem;">
+            <div class="flex justify-between items-center mb-1">
+              <span class="label" id="inspector-title">Result Inspector</span>
+              <div class="flex gap-1 items-center">
+                <button id="inspector-cancel" class="btn btn-danger hidden" style="padding:0.25rem 0.7rem;min-height:30px;font-size:0.72rem;">Cancel Job</button>
+                <button id="inspector-close" class="btn btn-ghost" style="padding:0.25rem 0.7rem;min-height:30px;font-size:0.72rem;">Close</button>
+              </div>
+            </div>
+            <img id="inspector-image" class="hidden mb-2" alt="Processed Output" style="max-width:100%;max-height:180px;border-radius:8px;border:1px solid var(--cd-border);display:block;" />
+            <pre id="inspector-body" style="background:var(--cd-midnight);padding:0.75rem;border-radius:8px;font-family:var(--cd-label);font-size:0.74rem;color:var(--cd-silver);max-height:170px;overflow:auto;white-space:pre-wrap;word-break:break-word;"></pre>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="container mb-3" id="network">
-      <div class="flex justify-between items-center mb-2">
-        <h2>Live Network</h2>
-        <span class="label">Real-time Volunteer Swarm</span>
-      </div>
-      <div class="card">
-        <div id="node-list">
-          <p class="muted" style="font-size:0.85rem;">Waiting for volunteer nodes to connect…</p>
+    <!-- PILLAR 05 · THE VISION · THE LIGHT REALM -->
+    <section class="light-realm" id="vision">
+      <div class="container">
+        <div class="label mb-1">A Different Dimension · 05 · The Vision</div>
+        <h2>Beyond the Horizon</h2>
+        <p class="light-realm-lead">Not everything extraordinary lives in darkness. Some things are born in light.</p>
+        <p class="light-realm-copy">A space dedicated to clarity, imagination, and the limitless possibilities of creation. The Future Has No Ceiling — An Empire of Infinite Possibilities.</p>
+        <div class="flex gap-2" style="flex-wrap:wrap;">
+          <a href="/node.html" class="btn btn-light-realm">Discover the Vision &#x2197;</a>
+          <a href="#legacy" class="btn btn-light-realm">Inspect Telemetry &#x2193;</a>
         </div>
       </div>
     </section>
 
-    
-    <section class="container mb-3" id="swarm">
-      <div class="flex justify-between items-center mb-2">
-        <h2>Live Swarm</h2>
-        <span class="label">Phase 5 · Cinematic Network</span>
+    <!-- PILLAR 06 · THE LEGACY -->
+    <section class="container pillar-section" id="legacy">
+      <div class="pillar-header">
+        <div class="pillar-title-group">
+          <span class="pillar-marker">06</span>
+          <h2>Stories That Remain</h2>
+        </div>
+        <span class="label">Analytics · Leaderboard · Developer API</span>
       </div>
-      <div class="card" style="padding:0;overflow:hidden;">
-        <canvas id="swarm-canvas" width="960" height="360" style="width:100%;height:auto;display:block;background:#030509;"></canvas>
-      </div>
-      <div class="mt-2 muted" style="font-size:0.75rem;" id="swarm-legend">Gold = high reputation · Blue = AI capable · Pulse = busy</div>
-    </section>
 
-    <section class="container mb-3">
-      <div class="label mb-2">System Log</div>
-      <div class="log-panel" id="system-log"></div>
+      <div id="analytics" class="mb-3">
+        <div class="grid-2">
+          <div class="card">
+            <div class="label mb-2">Execution &amp; Capability Summary</div>
+            <div id="analytics-summary" class="muted" style="font-size:0.86rem;">Loading analytics…</div>
+          </div>
+          <div class="card">
+            <div class="label mb-2">Top Contributor Nodes</div>
+            <div id="leaderboard-list" class="muted" style="font-size:0.86rem;">No contributors yet.</div>
+          </div>
+        </div>
+        <div class="card mt-2">
+          <div class="flex justify-between items-center mb-2">
+            <span class="label">Measured Throughput &amp; Latency History</span>
+            <span class="muted" id="analytics-chart-meta" style="font-size:0.76rem;">Collecting real samples…</span>
+          </div>
+          <svg id="analytics-chart" viewBox="0 0 640 120" style="width:100%;height:120px;display:block;background:var(--cd-midnight);border-radius:8px;border:1px solid var(--cd-border);"></svg>
+        </div>
+      </div>
+
+      <div class="card mb-3" id="developer">
+        <div class="flex justify-between items-center mb-2">
+          <h3>Developer API Console</h3>
+          <span class="label">Open API v1 · Cryptographic Keys</span>
+        </div>
+        <div class="grid-2">
+          <div>
+            <p class="muted mb-2" style="font-size:0.86rem;">Generate a SHA-256 hashed API key to submit and track distributed jobs programmatically via <code>/api/v1/jobs</code>.</p>
+            <div class="flex gap-2" style="flex-wrap:wrap;">
+              <input type="text" id="api-key-name" placeholder="App or Client Name" maxlength="40" style="flex:1;min-width:160px;" />
+              <button id="btn-create-key" class="btn btn-primary">Generate API Key</button>
+              <a href="/api/export" target="_blank" rel="noopener" class="btn btn-ghost">Export Snapshot</a>
+            </div>
+            <div id="api-key-result" class="hidden mt-2" style="background:var(--cd-midnight);border:1px solid var(--cd-border);border-radius:8px;padding:0.75rem;font-family:var(--cd-label);font-size:0.75rem;color:var(--cd-gold);word-break:break-all;"></div>
+            <div id="api-keys-list" class="mt-2 muted" style="font-size:0.82rem;">Loading active keys…</div>
+          </div>
+          <div>
+            <div class="label mb-1">Open API Endpoints</div>
+            <pre id="api-endpoints-box" style="background:var(--cd-midnight);border:1px solid var(--cd-border);border-radius:8px;padding:0.85rem;font-family:var(--cd-label);font-size:0.74rem;color:var(--cd-silver);overflow-x:auto;">GET  /api/v1/status
+GET  /api/v1/openapi.json
+GET  /api/metrics
+GET  /api/v1/nodes
+POST /api/v1/jobs
+GET  /api/v1/jobs/:id
+POST /api/jobs/:id/cancel
+GET  /api/v1/keys
+POST /api/v1/keys
+DELETE /api/v1/keys/:prefix</pre>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <div class="label mb-2">System Log</div>
+        <div class="log-panel" id="system-log"></div>
+      </div>
     </section>
   </main>
 
-  <footer class="footer">
+  <!-- PILLAR 07 · THE CONNECTION -->
+  <footer class="footer" id="connection">
     <div class="container">
-      <div class="footer-brand">CLOUD DYNASTY</div>
-      <div class="footer-tag">Beyond Boundaries · Beyond Time · Infinity Mesh MVP</div>
+      <div class="label mb-1">07 · The Connection · Enter the Dynasty</div>
+      <div class="footer-monumental">CLOUD DYNASTY</div>
+      <div class="footer-signature">Built on Vision · United by Purpose · Defined by Infinity</div>
+      <div class="footer-tag">Beyond Boundaries · Beyond Time · Infinity Mesh · Born Beyond the Ordinary</div>
+      <div class="footer-links">
+        <a href="/node.html">Join as Volunteer Node</a>
+        <a href="/api/v1/openapi.json" target="_blank" rel="noopener">OpenAPI Spec</a>
+        <a href="/api/metrics" target="_blank" rel="noopener">Prometheus Metrics</a>
+        <a href="/api/export" target="_blank" rel="noopener">Network Export</a>
+      </div>
     </div>
   </footer>
 
